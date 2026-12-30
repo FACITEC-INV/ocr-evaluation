@@ -2,6 +2,16 @@
 
 Local OCR services, batch clients, and reproducible evaluation tools for identity documents.
 
+## Local workspace
+
+```text
+workspace/
+  ocr-evaluation/  # Git repository: source code and documentation
+  experimento/    # Private datasets and reports, outside Git
+```
+
+Run all commands below from `ocr-evaluation`. The experiment tools default to the sibling `../experimento` directory; `--experiments` selects another location.
+
 ## Projects
 
 | Directory | Purpose |
@@ -33,7 +43,7 @@ The English schema is `filename`, `surnames`, `given_names`, `date_of_birth`, `p
 
 ## Data privacy
 
-Only reviewed source files and documentation are versioned. The root `.gitignore` denies files by default and permits source files only in the listed project directories. Images, identity documents, ground truth, OCR responses, experiment outputs, spreadsheets, credentials, environment files, logs, model weights, and Python caches remain local.
+The repository lives in its own `ocr-evaluation` directory. Keep private images, ground truth, OCR responses, and experiment outputs outside that directory. The `.gitignore` excludes common local inputs, generated data, credentials, environments, logs, model weights, and Python caches.
 
 Clients default to the loopback address; use `--api-url` to select your own server. OCR responses and generated reports can contain personal information. Keep outputs and terminal logs private. Restrict server access to trusted users; the example services do not implement authentication.
 

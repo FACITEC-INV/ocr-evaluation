@@ -61,7 +61,7 @@ def run(root, output=None):
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--experiments", type=Path, default=Path(__file__).resolve().parent.parent / "experimento")
+    cli.add_argument("--experiments", type=Path, default=Path(__file__).resolve().parents[2] / "experimento")
     cli.add_argument("--output", type=Path, help="Output root; defaults to the --experiments folder")
     args = cli.parse_args()
     run(args.experiments, args.output)

@@ -126,8 +126,8 @@ def collect_benchmarks(root):
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--experiments", type=Path, default=Path(__file__).resolve().parent.parent / "experimento")
-    cli.add_argument("--output", type=Path, help="Output workbook; defaults to experimento/comparacion_rendimiento.xlsx")
+    cli.add_argument("--experiments", type=Path, default=Path(__file__).resolve().parents[2] / "experimento")
+    cli.add_argument("--output", type=Path, help="Output workbook; defaults to ../experimento/comparacion_rendimiento.xlsx")
     args = cli.parse_args()
     output = args.output or args.experiments / "comparacion_rendimiento.xlsx"
     tables = collect_benchmarks(args.experiments)

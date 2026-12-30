@@ -309,8 +309,8 @@ def run(root, output, run_id, confirmed=False, origin_map=None):
 
 def main():
     cli=argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--experiments",type=Path,default=Path(__file__).resolve().parent.parent/"experimento")
-    cli.add_argument("--output",type=Path,help="Defaults to experimento/statistical_analysis/RUN_ID")
+    cli.add_argument("--experiments",type=Path,default=Path(__file__).resolve().parents[2]/"experimento")
+    cli.add_argument("--output",type=Path,help="Defaults to ../experimento/statistical_analysis/RUN_ID")
     cli.add_argument("--run-id",required=True)
     cli.add_argument("--confirm-new-run",action="store_true")
     cli.add_argument("--origin-map",type=Path,help="Optional CSV: subset,filename,origin_id; subset uses English names")

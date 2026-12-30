@@ -24,7 +24,7 @@ Single evaluation joins matching filenames and reports unmatched counts. The exp
 python mediciones/evaluate_experiments.py --experiments /private/experiments --output /private/reports
 ```
 
-Without options, input and output use the local `experimento` directory. Legacy directory and filename literals are retained for compatibility; no local experiment data is versioned.
+Without options, input and output use the sibling `../experimento` directory, outside the repository. Legacy directory and filename literals are retained for compatibility; no local experiment data is versioned.
 
 | Folder | Dataset |
 | --- | --- |
@@ -67,7 +67,7 @@ python mediciones/statistical_analysis.py --experiments /private/experiments --r
 
 Reads only existing per-image `metricas_ned_detalle.csv` in the twelve base directories; it does not recalculate NED/EMA or reuse previous statistical test tables. `--confirm-new-run` records the operator's provenance confirmation. Reports include SHA-256 input hashes, run ID, versions, and parameters.
 
-Default output is `experimento/statistical_analysis/{run-id}`; `--output` selects another directory. Outputs are descriptive statistics, bootstrap confidence intervals, Friedman results, Wilcoxon-Holm results, a four-sheet workbook, and `statistical_report.md`. Input data is unchanged.
+Default output is `../experimento/statistical_analysis/{run-id}`; `--output` selects another directory. Outputs are descriptive statistics, bootstrap confidence intervals, Friedman results, Wilcoxon-Holm results, a four-sheet workbook, and `statistical_report.md`. Input data is unchanged.
 
 Percentile bootstrap uses 10,000 origin-level resamples with seed 42. Descriptive values cover images and origin means; inference uses origin means exclusively. Friedman, Kendall W, and two-sided Wilcoxon with Holm are applied separately per subset/metric/category. Overall is primary; categories are exploratory. Holm adjusts the three pairs within a significant analysis, with no additional adjustment across subsets, categories, or metrics. Wilcoxon uses normal approximation, drops zero differences, and averages tied ranks; differences are rounded to 12 decimals only for ranking.
 
