@@ -5,7 +5,7 @@
 From the repository root:
 
 ```sh
-python mediciones/ocr_ned_evaluation.py --ground-truth /private/ground_truth.csv --predictions /private/predictions.csv --output /private/ned_metrics.xlsx
+python evaluation/ocr_ned_evaluation.py --ground-truth /private/ground_truth.csv --predictions /private/predictions.csv --output /private/ned_metrics.xlsx
 ```
 
 `--results` aliases `--predictions`. Without `--output`, the workbook is saved beside predictions. Relative paths start at the working directory. Delimiters are detected; `--gt-sep` and `--pred-sep` override detection. Strings and leading zeros are preserved.
@@ -21,7 +21,7 @@ Single evaluation joins matching filenames and reports unmatched counts. The exp
 ## Historical experiment layout
 
 ```sh
-python mediciones/evaluate_experiments.py --experiments /private/experiments --output /private/reports
+python evaluation/evaluate_experiments.py --experiments /private/experiments --output /private/reports
 ```
 
 Without options, input and output use the sibling `../experimento` directory, outside the repository. Legacy directory and filename literals are retained for compatibility; no local experiment data is versioned.
@@ -46,7 +46,7 @@ Combined reports use `real_combinado` and `sintetico_combinado`. `comparacion_em
 ## Computational performance
 
 ```sh
-python mediciones/consolidate_benchmarks.py --experiments /private/experiments --output /private/performance.xlsx
+python evaluation/consolidate_benchmarks.py --experiments /private/experiments --output /private/performance.xlsx
 ```
 
 This reads existing benchmarks without running inference. It exports overall performance (`rendimiento_general`), dataset performance (`rendimiento_conjuntos`), individual records (`benchmark_detalle`), and source/coverage audit (`benchmark_fuentes`). The experiment runner includes the same tables.
@@ -62,7 +62,7 @@ Check source coverage and provenance before comparing averages. A directory or f
 ## Paired statistical analysis
 
 ```sh
-python mediciones/statistical_analysis.py --experiments /private/experiments --run-id new_run --confirm-new-run
+python evaluation/statistical_analysis.py --experiments /private/experiments --run-id new_run --confirm-new-run
 ```
 
 Reads only existing per-image `metricas_ned_detalle.csv` in the twelve base directories; it does not recalculate NED/EMA or reuse previous statistical test tables. `--confirm-new-run` records the operator's provenance confirmation. Reports include SHA-256 input hashes, run ID, versions, and parameters.
@@ -76,7 +76,7 @@ All four `ned_*` and four `EMA_*` category columns and image identifiers are req
 `original_filename` and `parent_id` establish explicit origin links and must form a one-to-one relation covering originals. Synthetic links are checked against original `image_id`. Row order and recognized content are never used to infer origins. An optional verified map can supply missing links:
 
 ```sh
-python mediciones/statistical_analysis.py --run-id new_run --confirm-new-run --origin-map /private/origins.csv
+python evaluation/statistical_analysis.py --run-id new_run --confirm-new-run --origin-map /private/origins.csv
 ```
 
 Map columns are `subset,filename,origin_id` (legacy `archivo` is accepted on input). Subset names are English, such as `Real original`. Combined subsets require validated matching origin sets. Augmented data can be analyzed separately when its original-file link is unavailable.
@@ -86,7 +86,7 @@ Map columns are `subset,filename,origin_id` (legacy `archivo` is accepted on inp
 Install the root `requirements-evaluation.txt`, then run:
 
 ```sh
-python -m unittest discover -s mediciones -p 'test_*.py' -v
+python -m unittest discover -s evaluation -p 'test_*.py' -v
 ```
 
 Tests cover NED/EMA bounds and normalization, empty fields, invalid values, category/combined weighting, exports, benchmark selection and coverage, paired validation, explicit origin links, bootstrap behavior, ties, and statistical corrections. These checks do not validate live GPU inference.

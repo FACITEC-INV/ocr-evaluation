@@ -20,16 +20,16 @@ Run all commands below from `ocr-evaluation`. The experiment tools default to th
 | `dev/MinerU` | MinerU2.5-Pro-2605 service and local inference script |
 | `dev/PaddleOcr` | PaddleOCR-VL 1.6 service and local inference script |
 | `test_deepseekocr`, `test_mineru`, `test_paddleocr` | Batch OCR and benchmark clients |
-| `mediciones` | NED, exact match accuracy, benchmark consolidation, and paired statistics |
+| `evaluation` | NED, exact match accuracy, benchmark consolidation, and paired statistics |
 
-See [service instructions](dev/README.md) and [evaluation instructions](mediciones/README.md).
+See [service instructions](dev/README.md) and [evaluation instructions](evaluation/README.md).
 Use separate Python environments for the three inference backends. GPU dependencies must be installed and validated on the target inference server.
 
 ## Client and evaluation setup
 
 ```sh
 python -m pip install -r requirements-evaluation.txt
-python -m unittest discover -s mediciones -p 'test_*.py' -v
+python -m unittest discover -s evaluation -p 'test_*.py' -v
 python test_deepseekocr/batch_ocr_to_csv.py --input /path/to/private/images --output /path/to/private/results --api-url http://127.0.0.1:8000/ocr/
 ```
 
@@ -37,7 +37,7 @@ Each client makes one request per image for both OCR and benchmark metrics. Supp
 
 ## Language and historical data
 
-Source identifiers, comments, messages, documentation, and new structured OCR field names use English. Spanish document label strings remain in parsers because the source documents are in Spanish. `mediciones/legacy_schema.py` converts historical Spanish CSV headers to English at the input boundary and rejects ambiguous mixed headers.
+Source identifiers, comments, messages, documentation, and new structured OCR field names use English. Spanish document label strings remain in parsers because the source documents are in Spanish. `evaluation/legacy_schema.py` converts historical Spanish CSV headers to English at the input boundary and rejects ambiguous mixed headers.
 
 The English schema is `filename`, `surnames`, `given_names`, `date_of_birth`, `place_of_birth`, `expiration_date`, `sex`, and `document_number`. API consumers must use the English field names. Historical experiment directory names, result filenames, and workbook sheet names are retained as data format compatibility literals; existing local datasets and reports are not rewritten.
 

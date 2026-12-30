@@ -24,4 +24,4 @@ Inference timing includes consuming PaddleOCR's lazy output and excludes field p
 
 DeepSeek clients print full REST response bodies, and PaddleOCR clients print raw OCR text. Those logs and all generated outputs may contain personal data; keep them private.
 
-The evaluation tools are maintained only in [mediciones](../mediciones/README.md).
+The evaluation tools are maintained only in [evaluation](../evaluation/README.md).
