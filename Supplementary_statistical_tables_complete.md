@@ -1,6 +1,6 @@
 # Supplementary statistical tables
 
-Source-level analysis. DS \= DeepSeek-OCR 2; MU \= MinerU2.5-Pro; PO \= PaddleOCR-VL-1.6. Real subsets n \= 50; synthetic subsets n \= 100 independent source images. Category-level tests are exploratory. NED is on a 0–1 scale; EMA is in percent. CI \= 95% cluster-bootstrap interval for the mean.
+Source-level analysis. DS \= DeepSeek-OCR 2; MU \= MinerU2.5-Pro; PO \= PaddleOCR-VL-1.6. Real and synthetic subsets contain 50 and 100 independent source documents, respectively. For augmented subsets, scores were averaged across the seven variants of each source document; for combined subsets, scores were averaged across the original image and its seven variants. Category-level tests are exploratory. NED is on a 0–1 scale; EMA is expressed as a percentage. CI denotes the 95% percentile cluster-bootstrap confidence interval for the mean.
 
 ## Table S1. Descriptive statistics by field category
 
@@ -167,7 +167,7 @@ Unadjusted omnibus p-values; significance threshold 0.05.
 
 ## Table S3. Exploratory pairwise Wilcoxon tests
 
-Two-sided tests; p-values Holm-adjusted within each subset, metric and category. r is rank-biserial correlation for A minus B; positive r favors B for NED and A for EMA. Comparisons not performed following a nonsignificant or undefined Friedman test are identified by status.
+Two-sided tests; p-values Holm-adjusted within each subset, metric and category. r is rank-biserial correlation for A minus B; positive r favors B for NED and A for EMA. Comparisons not performed following a nonsignificant or undefined Friedman test are identified by status. The status `all_zero` indicates that all paired differences were zero; in these cases, p = 1 and r = 0 are reported by convention.
 
 | Subset | Metric | Category | Pair A–B | Statistic | Raw p | Holm p | r | Status |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
@@ -301,7 +301,7 @@ Holm adjustment across the 12 primary omnibus comparisons.
 
 ## Table S5. Complete primary Wilcoxon test results
 
-Holm adjustment across all 36 primary pairwise comparisons. Positive r favors B for NED and A for EMA.
+Holm adjustment across all 36 primary pairwise comparisons. Positive r favors B for NED and A for EMA. Nonzero denotes the number of nonzero paired differences, and W denotes the Wilcoxon signed-rank statistic. Statistical significance was determined using Holm-adjusted p-values at α = 0.05.
 
 | Subset | Metric | Pair A–B | n | Nonzero | W | Raw p | Holm p | r | Significant |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
@@ -393,3 +393,10 @@ SD: sample standard deviation; Q1 and Q3: first and third quartiles; IQR: interq
 | Synthetic combined | PO | 100 | 81.8036 | 7.6130 | 83.9286 | 76.7857 | 87.5000 | 10.7143 | 62.5000 | 94.6429 | 80.3393–83.2857 |
 
 &nbsp;
+
+## Figure S1. Recognition performance by field category
+
+![Figure S1](figure_s01_category_recognition_corrected.png)
+
+Bars represent mean source-level NED and EMA for the Text, Dates, and ID categories in the combined datasets. Category-level comparisons are exploratory.
+
