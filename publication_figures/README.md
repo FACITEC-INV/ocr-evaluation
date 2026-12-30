@@ -1,6 +1,6 @@
 # Publication recognition figures
 
-Three independent four-panel figures are generated from the existing public experimental results. All complete figures use a 180 x 130 mm canvas, a white background, and consistent historical model labels and colors.
+Three independent four-panel figures are generated from the existing public experimental results. All complete figures use a 180 x 130 mm canvas, a white background, and consistent author-confirmed model version labels and colors.
 
 ## Setup and execution
 
@@ -34,7 +34,7 @@ Times New Roman is selected when installed. DejaVu Serif is the explicit fallbac
 
 Only `level=origin` statistics are used. Original datasets contain one image per origin, Augmented seven, and Combined eight. There are 50 real and 100 synthetic independent origins per model. Combined is assembled only from the four base datasets, avoiding duplicate Combined rows.
 
-Historical labels are DeepSeek-OCR, MinerU2.5, and PaddleOCR-VL. Their directory or family names do not certify newer checkpoint revisions.
+The model labels are DeepSeek-OCR 2, MinerU2.5-Pro, and PaddleOCR-VL-1.6, as confirmed by the experiment author. The shared `model_registry.json` records their Hugging Face identifiers and legacy aliases. Immutable weight commit revisions were not recorded.
 
 The script validates all 144 origin-level model/subset/metric/category combinations against arithmetic means of existing image metrics, source descriptions, existing confidence intervals, and consolidated means. It does not rerun OCR, recalculate recognition metrics from text, resample bootstrap intervals, or perform new significance tests. Counts, pairings, finite values, ranges, duplicate records, origin sizes, and the seven distinct variant codes are checked before drawing.
 

@@ -19,7 +19,7 @@ FIELD_METRICS = [*FIELDS, *["EMA_" + f for f in FIELDS]]
 METRICS = NED + EMA + FIELD_METRICS
 DATASETS = {"original": "real_original", "aumentada": "real_augmented",
             "sintetico": "synthetic_original", "sintetico_aum": "synthetic_augmented"}
-MODELS = {"deepseek": "DeepSeek-OCR", "mineru": "MinerU2.5", "paddleocr": "PaddleOCR-VL"}
+from model_registry import MODELS, MODEL_IDS, REGISTRY, canonical_model_columns
 TIMING = ["load_time_s", "gpu_load_peak_mb", "inference_time_s", "gpu_inference_peak_mb"]
 PARAMETER_KEYS = {"value", "standard_deviation", "kernel_size", "matrix", "output_size",
                   "corner_displacement_fraction", "corner_displacement_pixels", "reference_length",
@@ -169,7 +169,7 @@ def export(root, output, image_archives=None, statistics=None, real_experiment_s
             all_benchmarks.append(records)
             coverage.append({"dataset": dataset, "model": label, "expected_images": len(gt),
                              "metric_images": len(safe), "valid_benchmark_images": int(valid.sum()),
-                             "checkpoint_revision": "not_recorded"})
+                             "checkpoint_revision": "not_recorded", "hugging_face_id": MODEL_IDS[label], "model_version_source": REGISTRY["version_source"]})
     details = pd.concat(all_details, ignore_index=True)
     benchmarks = pd.concat(all_benchmarks, ignore_index=True)
     write_csv(details, output / "results/per_image_metrics.csv")
@@ -206,7 +206,7 @@ def export(root, output, image_archives=None, statistics=None, real_experiment_s
     if statistics:
         source = Path(statistics)
         for name in ["descriptive_statistics.csv", "bootstrap_confidence_intervals.csv", "friedman_results.csv", "wilcoxon_holm_results.csv"]:
-            table = pd.read_csv(source / name)
+            table = canonical_model_columns(pd.read_csv(source / name, float_precision="round_trip"))
             # Free-text notes are unnecessary for numerical reproduction and may contain paths.
             table = table.drop(columns=["note"], errors="ignore")
             text_cols = table[[col for col in table if pd.api.types.is_string_dtype(table[col])]]
@@ -227,7 +227,7 @@ def export(root, output, image_archives=None, statistics=None, real_experiment_s
                 "models": list(MODELS.values()), "metric_rows": len(details), "benchmark_rows": len(benchmarks),
                 "generation_seeds": "per_image_seeds_not_recovered",
                 "confirmed_experiment_seeds": ({"real_augmented": real_experiment_seed} if real_experiment_seed is not None else {}) | ({"synthetic_original": synthetic_experiment_seed, "synthetic_augmented": synthetic_experiment_seed} if synthetic_experiment_seed is not None else {}),
-                "checkpoint_revisions": "not_recorded_in_historical_files",
+                "checkpoint_revisions": "weight_commit_revisions_not_recorded", "model_registry": "model_registry.json", "model_version_source": REGISTRY["version_source"], "hugging_face_ids": MODEL_IDS,
                 "real_data_policy": "Numerical metrics and geometry only; no images, ground truth, OCR, source names, UUIDs, image hashes, paths, or error messages.",
                 "statistical_tables": "Existing raw test statistics with primary Holm families refreshed; descriptive statistics and bootstrap intervals are not recalculated." if statistics else "not_exported"}
     (output / "manifest.json").write_text(json.dumps(manifest, indent=2)+"\n", encoding="utf-8")

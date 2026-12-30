@@ -6,7 +6,7 @@ import pandas as pd
 from ocr_ned_evaluation import evaluate, load_csv, ema_summary, export_reports
 from consolidate_benchmarks import collect_benchmarks
 
-MODELS = {"deepseek": "DeepSeek-OCR", "paddleocr": "PaddleOCR-VL", "mineru": "MinerU2.5"}
+from model_registry import MODELS
 DATASETS = {"original": "Real original", "aumentada": "Real augmented",
             "sintetico": "Synthetic original", "sintetico_aum": "Synthetic augmented"}
 

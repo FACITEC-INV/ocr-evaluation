@@ -38,6 +38,20 @@ class PublicationFigureTests(unittest.TestCase):
         self.assertLess(self.report['max_absolute_difference'], MODULE.ATOL)
         self.assertFalse(self.report['bootstrap_recalculated'])
 
+    def test_legacy_model_family_inputs_use_confirmed_display_names(self):
+        import tempfile
+        reverse = {entry["display_name"]: entry["legacy_label"] for entry in MODULE.MODEL_REGISTRY["models"]}
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            for name, relative in MODULE.SOURCES.items():
+                path = root/relative; path.parent.mkdir(parents=True, exist_ok=True)
+                frame = self.tables[name].copy()
+                frame["model"] = frame.model.replace(reverse)
+                frame.to_csv(path, index=False, float_format="%.17g")
+            actual, report = MODULE.validate_and_prepare(MODULE.load_inputs(root))
+            self.assertEqual(set(actual["overall_recognition_ci"].model), set(MODULE.MODELS))
+            self.assertTrue(report["passed"])
+
     def test_duplicate_image_is_rejected(self):
         tables = copy.deepcopy(self.tables)
         tables['metrics'] = pd.concat([tables['metrics'], tables['metrics'].iloc[[0]]], ignore_index=True)
@@ -132,6 +146,7 @@ class PublicationFigureTests(unittest.TestCase):
         for source in manifest['inputs'].values():
             self.assertEqual(MODULE.sha256(MODULE.ROOT/source['path']),source['sha256'])
         self.assertEqual(MODULE.sha256(OUTPUT/'generate_figures.py'),manifest['script']['sha256'])
+        self.assertEqual(MODULE.sha256(MODULE.ROOT/manifest["model_registry"]["path"]), manifest["model_registry"]["sha256"])
         for product in manifest['outputs']:
             self.assertEqual(MODULE.sha256(OUTPUT/product['path']),product['sha256'])
 

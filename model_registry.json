@@ -1,0 +1,30 @@
+{
+  "version_source": "user_confirmation",
+  "weight_revision_status": "not_recorded",
+  "models": [
+    {
+      "key": "deepseek",
+      "abbreviation": "DS",
+      "legacy_label": "DeepSeek-OCR",
+      "display_name": "DeepSeek-OCR 2",
+      "hugging_face_id": "deepseek-ai/DeepSeek-OCR-2",
+      "weight_revision": null
+    },
+    {
+      "key": "mineru",
+      "abbreviation": "MU",
+      "legacy_label": "MinerU2.5",
+      "display_name": "MinerU2.5-Pro",
+      "hugging_face_id": "opendatalab/MinerU2.5-Pro-2605-1.2B",
+      "weight_revision": null
+    },
+    {
+      "key": "paddleocr",
+      "abbreviation": "PO",
+      "legacy_label": "PaddleOCR-VL",
+      "display_name": "PaddleOCR-VL-1.6",
+      "hugging_face_id": "PaddlePaddle/PaddleOCR-VL-1.6",
+      "weight_revision": null
+    }
+  ]
+}

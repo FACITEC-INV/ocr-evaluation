@@ -16,8 +16,9 @@ import pandas as pd
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-MODELS = ["DeepSeek-OCR", "MinerU2.5", "PaddleOCR-VL"]
-COLORS = {"DeepSeek-OCR": "#0072B2", "MinerU2.5": "#D55E00", "PaddleOCR-VL": "#009E73"}
+MODEL_REGISTRY = json.loads((ROOT/"model_registry.json").read_text(encoding="utf-8"))
+MODELS = [entry["display_name"] for entry in MODEL_REGISTRY["models"]]
+COLORS = dict(zip(MODELS, ["#0072B2", "#D55E00", "#009E73"]))
 MARKERS = ["o", "s", "^"]
 COLUMNS = {"NED": {"Overall": "ned_overall", "Text": "ned_text", "Dates": "ned_dates", "ID": "ned_id"},
            "EMA": {"Overall": "EMA_overall", "Text": "EMA_text", "Dates": "EMA_dates", "ID": "EMA_id"}}
@@ -59,6 +60,8 @@ def load_inputs(artifacts):
         path = Path(artifacts) / relative
         require(path.is_file(), f"Missing required input: {relative}")
         tables[key] = pd.read_csv(path, float_precision="round_trip")
+        aliases = {entry["legacy_label"]: entry["display_name"] for entry in MODEL_REGISTRY["models"]}
+        if "model" in tables[key]: tables[key]["model"] = tables[key].model.replace(aliases)
     return tables
 
 
@@ -68,7 +71,7 @@ def validate_and_prepare(tables):
     required = {"dataset", "model", "image_id", "origin_id", "transformation"}
     require(required.issubset(metrics), "Per-image table is missing identifiers or transformation codes")
     require(set(metrics.dataset) == set(BASE), "Per-image input must contain exactly the four base datasets; Combined rows would duplicate images")
-    require(set(metrics.model) == set(MODELS), "Unexpected or missing historical model labels")
+    require(set(metrics.model) == set(MODELS), "Unexpected or missing confirmed model labels")
     require(not metrics.duplicated(["dataset", "model", "image_id"]).any(), "Duplicate per-image observations")
     check_numeric(metrics, columns, "Per-image metrics")
     for metric, mapping in COLUMNS.items():
@@ -306,10 +309,10 @@ def generate(artifacts, output):
                 "script": {"path": "publication_figures/generate_figures.py", "sha256": sha256(__file__)},
                 "versions": {"python": platform.python_version(), "matplotlib": matplotlib.__version__, "numpy": np.__version__, "pandas": pd.__version__},
                 "font": font, "layout": {"width_mm": WIDTH_MM, "height_mm": HEIGHT_MM, "png_dpi": DPI, "background": "white", "pdf_fonttype": 42, "svg_text": "editable text"},
-                "model_order": MODELS, "model_colors": COLORS, "statistical_level": "origin", "ci_source": SOURCES['intervals'], "boxplot_source": SOURCES['descriptions'],
+                "model_registry": {"path": "model_registry.json", "sha256": sha256(ROOT/"model_registry.json")}, "model_version_source": MODEL_REGISTRY["version_source"], "models": MODEL_REGISTRY["models"], "model_order": MODELS, "model_colors": COLORS, "statistical_level": "origin", "ci_source": SOURCES['intervals'], "boxplot_source": SOURCES['descriptions'],
                 "whiskers": "minimum and maximum origin means", "csv_precision": "17 significant digits, no presentation rounding", "validation": validation, "outputs": products}
     (output/"manifest.json").write_text(json.dumps(manifest, indent=2)+"\n", encoding="utf-8")
-    lines = ["# Figure validation", "", "Status: PASSED.", "", f"Numeric comparisons: {validation['numeric_comparisons']}.", f"Maximum absolute difference: {validation['max_absolute_difference']:.17g}.", f"Tolerances: atol={ATOL}, rtol={RTOL}.", "", "All 144 origin-level model/subset/metric/category records were checked against the per-origin observations, existing descriptions, existing confidence intervals, and consolidated means.", "", "Original/augmented/combined origin sizes are 1/7/8. Real datasets have 50 independent origins per model; synthetic datasets have 100. All models have identical image/origin/transform pairings. Combined observations were assembled only from the four base datasets.", "", "No OCR inference, recognition metric recalculation, bootstrap resampling, or new significance testing was performed. Only arithmetic means of existing numerical image metrics were calculated for validation and export.", "", "Boxplot quartiles and min/max whiskers were reused from origin-level descriptions and independently checked with linear sample quantiles. Error bars use the existing cluster bootstrap intervals, never SD or SEM.", "", "Input hashes were unchanged. Three separate complete figures were exported in PNG (600 DPI, white background), PDF, and SVG at 180 x 130 mm. Only public pseudonymous origin IDs were exported.", "", f"Font: {font['family']} ({font['filename']}).", "", "## Limitations", "", "Historical model-family labels do not establish checkpoint revisions. Existing intervals and statistics are reused as recorded; no new inferential claims are made. The manifest records their provenance. SVG preserves editable text and requires the recorded font for identical rendering."]
+    lines = ["# Figure validation", "", "Status: PASSED.", "", f"Numeric comparisons: {validation['numeric_comparisons']}.", f"Maximum absolute difference: {validation['max_absolute_difference']:.17g}.", f"Tolerances: atol={ATOL}, rtol={RTOL}.", "", "All 144 origin-level model/subset/metric/category records were checked against the per-origin observations, existing descriptions, existing confidence intervals, and consolidated means.", "", "Original/augmented/combined origin sizes are 1/7/8. Real datasets have 50 independent origins per model; synthetic datasets have 100. All models have identical image/origin/transform pairings. Combined observations were assembled only from the four base datasets.", "", "No OCR inference, recognition metric recalculation, bootstrap resampling, or new significance testing was performed. Only arithmetic means of existing numerical image metrics were calculated for validation and export.", "", "Boxplot quartiles and min/max whiskers were reused from origin-level descriptions and independently checked with linear sample quantiles. Error bars use the existing cluster bootstrap intervals, never SD or SEM.", "", "Input hashes were unchanged. Three separate complete figures were exported in PNG (600 DPI, white background), PDF, and SVG at 180 x 130 mm. Only public pseudonymous origin IDs were exported.", "", f"Font: {font['family']} ({font['filename']}).", "", "## Limitations", "", "Model release names and Hugging Face identifiers follow the author-confirmed registry. Immutable weight commit revisions were not recorded. Existing intervals and statistics are reused as recorded; no new inferential claims are made. The manifest records their provenance. SVG preserves editable text and requires the recorded font for identical rendering."]
     (output/"validation_report.md").write_text("\n".join(lines)+"\n", encoding="utf-8")
     print(json.dumps({"figures": 3, "files": 9, "data_tables": 4, "font": font['family'], "max_absolute_difference": validation['max_absolute_difference']}))
     return manifest

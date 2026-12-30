@@ -1,289 +1,289 @@
 subset,metric,category,analysis,model,level,n_images,n_units,mean,ci95_low,ci95_high,iterations,seed,method
-Real original,NED,Overall,primary,DeepSeek-OCR,image,50,50,0.22214646464646459,0.13227642238713661,0.32213107606679031,10000,42,cluster percentile bootstrap
-Real original,NED,Overall,primary,DeepSeek-OCR,origin,50,50,0.22214646464646459,0.13227642238713661,0.32213107606679031,10000,42,cluster percentile bootstrap
-Real original,NED,Overall,primary,MinerU2.5,image,50,50,0.017111111111111001,0.0056337868480725002,0.032343693310657499,10000,42,cluster percentile bootstrap
-Real original,NED,Overall,primary,MinerU2.5,origin,50,50,0.017111111111111001,0.0056337868480725002,0.032343693310657499,10000,42,cluster percentile bootstrap
-Real original,NED,Overall,primary,PaddleOCR-VL,image,50,50,0.096737761771375094,0.056157100340135997,0.14557782613045209,10000,42,cluster percentile bootstrap
-Real original,NED,Overall,primary,PaddleOCR-VL,origin,50,50,0.096737761771375094,0.056157100340135997,0.14557782613045209,10000,42,cluster percentile bootstrap
-Real original,NED,Text,secondary,DeepSeek-OCR,image,50,50,0.25325631313131308,0.16268617424242421,0.35350208333333327,10000,42,cluster percentile bootstrap
-Real original,NED,Text,secondary,DeepSeek-OCR,origin,50,50,0.25325631313131308,0.16268617424242421,0.35350208333333327,10000,42,cluster percentile bootstrap
-Real original,NED,Text,secondary,MinerU2.5,image,50,50,0.0133015873015872,0.0017430555555554999,0.034367757936507898,10000,42,cluster percentile bootstrap
-Real original,NED,Text,secondary,MinerU2.5,origin,50,50,0.0133015873015872,0.0017430555555554999,0.034367757936507898,10000,42,cluster percentile bootstrap
-Real original,NED,Text,secondary,PaddleOCR-VL,image,50,50,0.074933940242763702,0.0325337549603174,0.12642831028244619,10000,42,cluster percentile bootstrap
-Real original,NED,Text,secondary,PaddleOCR-VL,origin,50,50,0.074933940242763702,0.0325337549603174,0.12642831028244619,10000,42,cluster percentile bootstrap
-Real original,NED,Dates,secondary,DeepSeek-OCR,image,50,50,0.17100000000000001,0.074999999999999997,0.27300000000000002,10000,42,cluster percentile bootstrap
-Real original,NED,Dates,secondary,DeepSeek-OCR,origin,50,50,0.17100000000000001,0.074999999999999997,0.27300000000000002,10000,42,cluster percentile bootstrap
-Real original,NED,Dates,secondary,MinerU2.5,image,50,50,0.019,0.0040000000000000001,0.042999999999999997,10000,42,cluster percentile bootstrap
-Real original,NED,Dates,secondary,MinerU2.5,origin,50,50,0.019,0.0040000000000000001,0.042999999999999997,10000,42,cluster percentile bootstrap
-Real original,NED,Dates,secondary,PaddleOCR-VL,image,50,50,0.063,0.021000000000000001,0.114,10000,42,cluster percentile bootstrap
-Real original,NED,Dates,secondary,PaddleOCR-VL,origin,50,50,0.063,0.021000000000000001,0.114,10000,42,cluster percentile bootstrap
-Real original,NED,ID,secondary,DeepSeek-OCR,image,50,50,0.20000000000000001,0.1028571428571428,0.3085714285714285,10000,42,cluster percentile bootstrap
-Real original,NED,ID,secondary,DeepSeek-OCR,origin,50,50,0.20000000000000001,0.1028571428571428,0.3085714285714285,10000,42,cluster percentile bootstrap
-Real original,NED,ID,secondary,MinerU2.5,image,50,50,0.028571428571428501,0.0028571428571427999,0.074285714285714205,10000,42,cluster percentile bootstrap
-Real original,NED,ID,secondary,MinerU2.5,origin,50,50,0.028571428571428501,0.0028571428571427999,0.074285714285714205,10000,42,cluster percentile bootstrap
-Real original,NED,ID,secondary,PaddleOCR-VL,image,50,50,0.25142857142857139,0.14000000000000001,0.37428571428571422,10000,42,cluster percentile bootstrap
-Real original,NED,ID,secondary,PaddleOCR-VL,origin,50,50,0.25142857142857139,0.14000000000000001,0.37428571428571422,10000,42,cluster percentile bootstrap
-Real original,EMA,Overall,primary,DeepSeek-OCR,image,50,50,72.857142857142861,63.142857142857146,81.428571428571431,10000,42,cluster percentile bootstrap
-Real original,EMA,Overall,primary,DeepSeek-OCR,origin,50,50,72.857142857142861,63.142857142857146,81.428571428571431,10000,42,cluster percentile bootstrap
-Real original,EMA,Overall,primary,MinerU2.5,image,50,50,94,91.142857142857153,96.571428571428555,10000,42,cluster percentile bootstrap
-Real original,EMA,Overall,primary,MinerU2.5,origin,50,50,94,91.142857142857153,96.571428571428555,10000,42,cluster percentile bootstrap
-Real original,EMA,Overall,primary,PaddleOCR-VL,image,50,50,85.714285714285694,79.428571428571431,91.142857142857139,10000,42,cluster percentile bootstrap
-Real original,EMA,Overall,primary,PaddleOCR-VL,origin,50,50,85.714285714285708,79.428571428571431,91.142857142857139,10000,42,cluster percentile bootstrap
-Real original,EMA,Text,secondary,DeepSeek-OCR,image,50,50,72,62,81.5,10000,42,cluster percentile bootstrap
-Real original,EMA,Text,secondary,DeepSeek-OCR,origin,50,50,72,62,81.5,10000,42,cluster percentile bootstrap
-Real original,EMA,Text,secondary,MinerU2.5,image,50,50,95,91.5,98,10000,42,cluster percentile bootstrap
-Real original,EMA,Text,secondary,MinerU2.5,origin,50,50,95,91.5,98,10000,42,cluster percentile bootstrap
-Real original,EMA,Text,secondary,PaddleOCR-VL,image,50,50,87,80,93,10000,42,cluster percentile bootstrap
-Real original,EMA,Text,secondary,PaddleOCR-VL,origin,50,50,87,80,93,10000,42,cluster percentile bootstrap
-Real original,EMA,Dates,secondary,DeepSeek-OCR,image,50,50,76,65,86,10000,42,cluster percentile bootstrap
-Real original,EMA,Dates,secondary,DeepSeek-OCR,origin,50,50,76,65,86,10000,42,cluster percentile bootstrap
-Real original,EMA,Dates,secondary,MinerU2.5,image,50,50,93,88,97,10000,42,cluster percentile bootstrap
-Real original,EMA,Dates,secondary,MinerU2.5,origin,50,50,93,88,97,10000,42,cluster percentile bootstrap
-Real original,EMA,Dates,secondary,PaddleOCR-VL,image,50,50,92,86,97,10000,42,cluster percentile bootstrap
-Real original,EMA,Dates,secondary,PaddleOCR-VL,origin,50,50,92,86,97,10000,42,cluster percentile bootstrap
-Real original,EMA,ID,secondary,DeepSeek-OCR,image,50,50,70,58,82,10000,42,cluster percentile bootstrap
-Real original,EMA,ID,secondary,DeepSeek-OCR,origin,50,50,70,58,82,10000,42,cluster percentile bootstrap
-Real original,EMA,ID,secondary,MinerU2.5,image,50,50,92,84,98,10000,42,cluster percentile bootstrap
-Real original,EMA,ID,secondary,MinerU2.5,origin,50,50,92,84,98,10000,42,cluster percentile bootstrap
-Real original,EMA,ID,secondary,PaddleOCR-VL,image,50,50,68,54,80,10000,42,cluster percentile bootstrap
-Real original,EMA,ID,secondary,PaddleOCR-VL,origin,50,50,68,54,80,10000,42,cluster percentile bootstrap
-Real augmented,NED,Overall,primary,DeepSeek-OCR,image,350,50,0.15704252109557909,0.1132306598394742,0.21040006735645511,10000,42,cluster percentile bootstrap
-Real augmented,NED,Overall,primary,DeepSeek-OCR,origin,350,50,0.15704252109557909,0.1132306598394742,0.21040006735645511,10000,42,cluster percentile bootstrap
-Real augmented,NED,Overall,primary,MinerU2.5,image,350,50,0.0236290466061111,0.011898875715699701,0.037362669591646101,10000,42,cluster percentile bootstrap
-Real augmented,NED,Overall,primary,MinerU2.5,origin,350,50,0.0236290466061111,0.011898875715699701,0.037362669591646101,10000,42,cluster percentile bootstrap
-Real augmented,NED,Overall,primary,PaddleOCR-VL,image,350,50,0.091847466732631305,0.061506591060500097,0.1271652661329617,10000,42,cluster percentile bootstrap
-Real augmented,NED,Overall,primary,PaddleOCR-VL,origin,350,50,0.091847466732631194,0.061506591060500097,0.1271652661329617,10000,42,cluster percentile bootstrap
-Real augmented,NED,Text,secondary,DeepSeek-OCR,image,350,50,0.1941642863285665,0.14795488176730021,0.24821518515799459,10000,42,cluster percentile bootstrap
-Real augmented,NED,Text,secondary,DeepSeek-OCR,origin,350,50,0.1941642863285665,0.14795488176730021,0.24821518515799451,10000,42,cluster percentile bootstrap
-Real augmented,NED,Text,secondary,MinerU2.5,image,350,50,0.021840627479061701,0.0089340906757439005,0.038271822040219498,10000,42,cluster percentile bootstrap
-Real augmented,NED,Text,secondary,MinerU2.5,origin,350,50,0.021840627479061701,0.0089340906757439005,0.038271822040219498,10000,42,cluster percentile bootstrap
-Real augmented,NED,Text,secondary,PaddleOCR-VL,image,350,50,0.069314699435165994,0.040995709921497703,0.1020778680324877,10000,42,cluster percentile bootstrap
-Real augmented,NED,Text,secondary,PaddleOCR-VL,origin,350,50,0.069314699435165994,0.040995709921497703,0.1020778680324877,10000,42,cluster percentile bootstrap
-Real augmented,NED,Dates,secondary,DeepSeek-OCR,image,350,50,0.092340659340659298,0.0471964285714285,0.14801153846153839,10000,42,cluster percentile bootstrap
-Real augmented,NED,Dates,secondary,DeepSeek-OCR,origin,350,50,0.092340659340659298,0.0471964285714285,0.14801153846153839,10000,42,cluster percentile bootstrap
-Real augmented,NED,Dates,secondary,MinerU2.5,image,350,50,0.017999999999999999,0.0065714285714284998,0.0328571428571428,10000,42,cluster percentile bootstrap
-Real augmented,NED,Dates,secondary,MinerU2.5,origin,350,50,0.017999999999999999,0.0065714285714284998,0.0328571428571428,10000,42,cluster percentile bootstrap
-Real augmented,NED,Dates,secondary,PaddleOCR-VL,image,350,50,0.070999999999999994,0.040000000000000001,0.1064285714285714,10000,42,cluster percentile bootstrap
-Real augmented,NED,Dates,secondary,PaddleOCR-VL,origin,350,50,0.070999999999999994,0.040000000000000001,0.1064285714285714,10000,42,cluster percentile bootstrap
-Real augmented,NED,ID,secondary,DeepSeek-OCR,image,350,50,0.13795918367346929,0.077142857142857096,0.20693877551020409,10000,42,cluster percentile bootstrap
-Real augmented,NED,ID,secondary,DeepSeek-OCR,origin,350,50,0.13795918367346929,0.077142857142857096,0.20693877551020401,10000,42,cluster percentile bootstrap
-Real augmented,NED,ID,secondary,MinerU2.5,image,350,50,0.042040816326530603,0.0122448979591836,0.088163265306122396,10000,42,cluster percentile bootstrap
-Real augmented,NED,ID,secondary,MinerU2.5,origin,350,50,0.042040816326530603,0.0122448979591836,0.088163265306122396,10000,42,cluster percentile bootstrap
-Real augmented,NED,ID,secondary,PaddleOCR-VL,image,350,50,0.22367346938775509,0.14326530612244889,0.31062244897959168,10000,42,cluster percentile bootstrap
-Real augmented,NED,ID,secondary,PaddleOCR-VL,origin,350,50,0.22367346938775501,0.14326530612244889,0.31062244897959168,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Overall,primary,DeepSeek-OCR,image,350,50,77.755102040816311,72.447959183673461,82.408163265306129,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Overall,primary,DeepSeek-OCR,origin,350,50,77.755102040816325,72.447959183673461,82.408163265306115,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Overall,primary,MinerU2.5,image,350,50,92.693877551020407,90,95.183673469387756,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Overall,primary,MinerU2.5,origin,350,50,92.693877551020407,90,95.183673469387756,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Overall,primary,PaddleOCR-VL,image,350,50,85.959183673469383,81.306122448979593,90.122448979591837,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Overall,primary,PaddleOCR-VL,origin,350,50,85.959183673469383,81.306122448979593,90.122448979591823,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Text,secondary,DeepSeek-OCR,image,350,50,76,69.928571428571431,81.501785714285688,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Text,secondary,DeepSeek-OCR,origin,350,50,76,69.928571428571416,81.501785714285688,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Text,secondary,MinerU2.5,image,350,50,93.285714285714278,89.928571428571431,96.285714285714278,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Text,secondary,MinerU2.5,origin,350,50,93.285714285714278,89.928571428571416,96.285714285714278,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Text,secondary,PaddleOCR-VL,image,350,50,88.071428571428569,82.928571428571431,92.642857142857139,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Text,secondary,PaddleOCR-VL,origin,350,50,88.071428571428555,82.928571428571431,92.642857142857139,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Dates,secondary,DeepSeek-OCR,image,350,50,82.142857142857139,75.428571428571431,88.428571428571431,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Dates,secondary,DeepSeek-OCR,origin,350,50,82.142857142857139,75.428571428571431,88.428571428571431,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Dates,secondary,MinerU2.5,image,350,50,92.285714285714278,87.857142857142861,96.142857142857139,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Dates,secondary,MinerU2.5,origin,350,50,92.285714285714278,87.857142857142861,96.142857142857139,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Dates,secondary,PaddleOCR-VL,image,350,50,89.571428571428569,84.285714285714292,94.142857142857139,10000,42,cluster percentile bootstrap
-Real augmented,EMA,Dates,secondary,PaddleOCR-VL,origin,350,50,89.571428571428569,84.285714285714292,94.142857142857153,10000,42,cluster percentile bootstrap
-Real augmented,EMA,ID,secondary,DeepSeek-OCR,image,350,50,76,66.285714285714292,85.428571428571431,10000,42,cluster percentile bootstrap
-Real augmented,EMA,ID,secondary,DeepSeek-OCR,origin,350,50,76.000000000000014,66.285714285714278,85.428571428571416,10000,42,cluster percentile bootstrap
-Real augmented,EMA,ID,secondary,MinerU2.5,image,350,50,91.142857142857139,84,96.857142857142861,10000,42,cluster percentile bootstrap
-Real augmented,EMA,ID,secondary,MinerU2.5,origin,350,50,91.142857142857139,83.999999999999986,96.857142857142861,10000,42,cluster percentile bootstrap
-Real augmented,EMA,ID,secondary,PaddleOCR-VL,image,350,50,70.285714285714292,60,80.285714285714292,10000,42,cluster percentile bootstrap
-Real augmented,EMA,ID,secondary,PaddleOCR-VL,origin,350,50,70.285714285714292,60,80.285714285714278,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Overall,primary,DeepSeek-OCR,image,100,100,0.14007989629418191,0.1179795668617097,0.16228165584415569,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Overall,primary,DeepSeek-OCR,origin,100,100,0.14007989629418191,0.1179795668617097,0.16228165584415569,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Overall,primary,MinerU2.5,image,100,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Overall,primary,MinerU2.5,origin,100,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Overall,primary,PaddleOCR-VL,image,100,100,0.16837662337662329,0.15111655844155841,0.1852211038961038,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Overall,primary,PaddleOCR-VL,origin,100,100,0.16837662337662329,0.15111655844155841,0.1852211038961038,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Text,secondary,DeepSeek-OCR,image,100,100,0.17013981851481849,0.14590837912087909,0.19391874999999989,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Text,secondary,DeepSeek-OCR,origin,100,100,0.17013981851481849,0.14590837912087909,0.19391874999999989,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Text,secondary,MinerU2.5,image,100,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Text,secondary,MinerU2.5,origin,100,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Text,secondary,PaddleOCR-VL,image,100,100,0.084659090909090906,0.062056818181818102,0.1077397727272727,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Text,secondary,PaddleOCR-VL,origin,100,100,0.084659090909090906,0.062056818181818102,0.1077397727272727,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Dates,secondary,DeepSeek-OCR,image,100,100,0.02,0.0050000000000000001,0.040000000000000001,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Dates,secondary,DeepSeek-OCR,origin,100,100,0.02,0.0050000000000000001,0.040000000000000001,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Dates,secondary,MinerU2.5,image,100,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Dates,secondary,MinerU2.5,origin,100,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Dates,secondary,PaddleOCR-VL,image,100,100,0.41999999999999998,0.38,0.45500000000000002,10000,42,cluster percentile bootstrap
-Synthetic original,NED,Dates,secondary,PaddleOCR-VL,origin,100,100,0.41999999999999998,0.38,0.45500000000000002,10000,42,cluster percentile bootstrap
-Synthetic original,NED,ID,secondary,DeepSeek-OCR,image,100,100,0.26000000000000001,0.17999999999999999,0.34999999999999998,10000,42,cluster percentile bootstrap
-Synthetic original,NED,ID,secondary,DeepSeek-OCR,origin,100,100,0.26000000000000001,0.17999999999999999,0.34999999999999998,10000,42,cluster percentile bootstrap
-Synthetic original,NED,ID,secondary,MinerU2.5,image,100,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic original,NED,ID,secondary,MinerU2.5,origin,100,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic original,NED,ID,secondary,PaddleOCR-VL,image,100,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic original,NED,ID,secondary,PaddleOCR-VL,origin,100,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Overall,primary,DeepSeek-OCR,image,100,100,84.142857142857153,81.857142857142833,86.571428571428555,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Overall,primary,DeepSeek-OCR,origin,100,100,84.142857142857139,81.857142857142833,86.571428571428555,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Overall,primary,MinerU2.5,image,100,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Overall,primary,MinerU2.5,origin,100,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Overall,primary,PaddleOCR-VL,image,100,100,81.857142857142847,79.857142857142847,83.857142857142847,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Overall,primary,PaddleOCR-VL,origin,100,100,81.857142857142847,79.857142857142847,83.857142857142847,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Text,secondary,DeepSeek-OCR,image,100,100,79.75,77,82.5,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Text,secondary,DeepSeek-OCR,origin,100,100,79.75,77,82.5,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Text,secondary,MinerU2.5,image,100,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Text,secondary,MinerU2.5,origin,100,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Text,secondary,PaddleOCR-VL,image,100,100,89.25,86.5,92,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Text,secondary,PaddleOCR-VL,origin,100,100,89.25,86.5,92,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Dates,secondary,DeepSeek-OCR,image,100,100,98,96,99.5,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Dates,secondary,DeepSeek-OCR,origin,100,100,98,96,99.5,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Dates,secondary,MinerU2.5,image,100,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Dates,secondary,MinerU2.5,origin,100,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Dates,secondary,PaddleOCR-VL,image,100,100,58,54.5,62,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,Dates,secondary,PaddleOCR-VL,origin,100,100,58,54.5,62,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,ID,secondary,DeepSeek-OCR,image,100,100,74,65,82,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,ID,secondary,DeepSeek-OCR,origin,100,100,74,65,82,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,ID,secondary,MinerU2.5,image,100,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,ID,secondary,MinerU2.5,origin,100,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,ID,secondary,PaddleOCR-VL,image,100,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic original,EMA,ID,secondary,PaddleOCR-VL,origin,100,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Overall,primary,DeepSeek-OCR,image,700,100,0.1055542042991022,0.095197810055590595,0.1156903448592223,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Overall,primary,DeepSeek-OCR,origin,700,100,0.1055542042991022,0.095197810055590595,0.1156903448592223,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Overall,primary,MinerU2.5,image,700,100,0.0016416814144905,0.0011344407722295999,0.0022571257603106998,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Overall,primary,MinerU2.5,origin,700,100,0.0016416814144905,0.0011344407722295999,0.0022571257603106998,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Overall,primary,PaddleOCR-VL,image,700,100,0.16571769811820819,0.1543753636032334,0.17710999204876751,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Overall,primary,PaddleOCR-VL,origin,700,100,0.1657176981182083,0.1543753636032334,0.1771099920487674,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Text,secondary,DeepSeek-OCR,image,700,100,0.12043414323771461,0.10923557134829449,0.13143315337935871,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Text,secondary,DeepSeek-OCR,origin,700,100,0.12043414323771461,0.10923557134829449,0.13143315337935871,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Text,secondary,MinerU2.5,image,700,100,0.0028015139039298002,0.0019122044818801001,0.0038812433437827002,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Text,secondary,MinerU2.5,origin,700,100,0.0028015139039298002,0.0019122044818801001,0.0038812433437827002,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Text,secondary,PaddleOCR-VL,image,700,100,0.095720257421150201,0.077157476229127997,0.1146597141697588,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Text,secondary,PaddleOCR-VL,origin,700,100,0.095720257421150201,0.077157476229127997,0.1146597141697588,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Dates,secondary,DeepSeek-OCR,image,700,100,0.0064285714285713998,0.0021428571428571,0.012142857142857099,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Dates,secondary,DeepSeek-OCR,origin,700,100,0.0064285714285713998,0.0021428571428571,0.012142857142857099,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Dates,secondary,MinerU2.5,image,700,100,0.00014285714285709999,0,0.00035714285714280001,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Dates,secondary,MinerU2.5,origin,700,100,0.00014285714285709999,0,0.00035714285714280001,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Dates,secondary,PaddleOCR-VL,image,700,100,0.35785714285714287,0.33642857142857141,0.37928571428571428,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,Dates,secondary,PaddleOCR-VL,origin,700,100,0.35785714285714287,0.33642857142857141,0.37928571428571412,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,ID,secondary,DeepSeek-OCR,image,700,100,0.24428571428571419,0.2071428571428571,0.28142857142857142,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,ID,secondary,DeepSeek-OCR,origin,700,100,0.24428571428571419,0.20714285714285699,0.28142857142857131,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,ID,secondary,MinerU2.5,image,700,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,ID,secondary,MinerU2.5,origin,700,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,ID,secondary,PaddleOCR-VL,image,700,100,0.061428571428571402,0.0385714285714285,0.088571428571428495,10000,42,cluster percentile bootstrap
-Synthetic augmented,NED,ID,secondary,PaddleOCR-VL,origin,700,100,0.061428571428571402,0.0385714285714285,0.088571428571428495,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Overall,primary,DeepSeek-OCR,image,700,100,87.81632653061223,86.673469387755091,88.979591836734684,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Overall,primary,DeepSeek-OCR,origin,700,100,87.816326530612201,86.673469387755091,88.979591836734684,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Overall,primary,MinerU2.5,image,700,100,98.714285714285722,98.387755102040799,99.020408163265301,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Overall,primary,MinerU2.5,origin,700,100,98.714285714285722,98.387755102040799,99.020408163265316,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Overall,primary,PaddleOCR-VL,image,700,100,81.795918367346943,80.34693877551021,83.265306122448976,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Overall,primary,PaddleOCR-VL,origin,700,100,81.795918367346928,80.346938775510182,83.265306122448962,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Text,secondary,DeepSeek-OCR,image,700,100,85.107142857142861,83.571428571428569,86.607142857142861,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Text,secondary,DeepSeek-OCR,origin,700,100,85.107142857142847,83.571428571428584,86.607142857142847,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Text,secondary,MinerU2.5,image,700,100,97.821428571428555,97.25,98.357142857142861,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Text,secondary,MinerU2.5,origin,700,100,97.821428571428555,97.25,98.357142857142847,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Text,secondary,PaddleOCR-VL,image,700,100,87.571428571428569,84.964285714285708,90.071428571428569,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Text,secondary,PaddleOCR-VL,origin,700,100,87.571428571428569,84.964285714285708,90.071428571428569,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Dates,secondary,DeepSeek-OCR,image,700,100,99.357142857142861,98.785714285714278,99.785714285714278,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Dates,secondary,DeepSeek-OCR,origin,700,100,99.357142857142861,98.785714285714278,99.785714285714278,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Dates,secondary,MinerU2.5,image,700,100,99.857142857142861,99.642857142857139,100,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Dates,secondary,MinerU2.5,origin,700,100,99.857142857142861,99.642857142857139,100,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Dates,secondary,PaddleOCR-VL,image,700,100,64.214285714285708,62.071428571428569,66.357142857142861,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,Dates,secondary,PaddleOCR-VL,origin,700,100,64.214285714285722,62.071428571428577,66.357142857142875,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,ID,secondary,DeepSeek-OCR,image,700,100,75.571428571428569,71.857142857142861,79.285714285714292,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,ID,secondary,DeepSeek-OCR,origin,700,100,75.571428571428569,71.857142857142847,79.285714285714278,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,ID,secondary,MinerU2.5,image,700,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,ID,secondary,MinerU2.5,origin,700,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,ID,secondary,PaddleOCR-VL,image,700,100,93.857142857142861,91.142857142857139,96.142857142857139,10000,42,cluster percentile bootstrap
-Synthetic augmented,EMA,ID,secondary,PaddleOCR-VL,origin,700,100,93.857142857142847,91.142857142857153,96.142857142857153,10000,42,cluster percentile bootstrap
-Real combined,NED,Overall,primary,DeepSeek-OCR,image,400,50,0.16518051403943981,0.1174305537905721,0.2212754365271288,10000,42,cluster percentile bootstrap
-Real combined,NED,Overall,primary,DeepSeek-OCR,origin,400,50,0.16518051403943981,0.1174305537905721,0.2212754365271288,10000,42,cluster percentile bootstrap
-Real combined,NED,Overall,primary,MinerU2.5,image,400,50,0.022814304669236101,0.011296395718375001,0.036537697776478903,10000,42,cluster percentile bootstrap
-Real combined,NED,Overall,primary,MinerU2.5,origin,400,50,0.022814304669236,0.011296395718375001,0.036537697776478903,10000,42,cluster percentile bootstrap
-Real combined,NED,Overall,primary,PaddleOCR-VL,image,400,50,0.092458753612474201,0.061801757962953799,0.12838654975485461,10000,42,cluster percentile bootstrap
-Real combined,NED,Overall,primary,PaddleOCR-VL,origin,400,50,0.092458753612474201,0.061801757962953799,0.12838654975485461,10000,42,cluster percentile bootstrap
-Real combined,NED,Text,secondary,DeepSeek-OCR,image,400,50,0.2015507896789098,0.1516299288844325,0.25828141132985788,10000,42,cluster percentile bootstrap
-Real combined,NED,Text,secondary,DeepSeek-OCR,origin,400,50,0.2015507896789098,0.1516299288844325,0.25828141132985788,10000,42,cluster percentile bootstrap
-Real combined,NED,Text,secondary,MinerU2.5,image,400,50,0.020773247456877399,0.0081520275297619002,0.037720517813759201,10000,42,cluster percentile bootstrap
-Real combined,NED,Text,secondary,MinerU2.5,origin,400,50,0.020773247456877399,0.0081520275297619002,0.037720517813759201,10000,42,cluster percentile bootstrap
-Real combined,NED,Text,secondary,PaddleOCR-VL,image,400,50,0.070017104536115704,0.0416236029875965,0.1037323497561385,10000,42,cluster percentile bootstrap
-Real combined,NED,Text,secondary,PaddleOCR-VL,origin,400,50,0.070017104536115704,0.0416236029875965,0.1037323497561385,10000,42,cluster percentile bootstrap
-Real combined,NED,Dates,secondary,DeepSeek-OCR,image,400,50,0.10217307692307689,0.053284615384615298,0.1607694711538461,10000,42,cluster percentile bootstrap
-Real combined,NED,Dates,secondary,DeepSeek-OCR,origin,400,50,0.10217307692307689,0.053284615384615298,0.1607694711538461,10000,42,cluster percentile bootstrap
-Real combined,NED,Dates,secondary,MinerU2.5,image,400,50,0.018124999999999999,0.0064999999999999997,0.033875000000000002,10000,42,cluster percentile bootstrap
-Real combined,NED,Dates,secondary,MinerU2.5,origin,400,50,0.018124999999999999,0.0064999999999999997,0.033875000000000002,10000,42,cluster percentile bootstrap
-Real combined,NED,Dates,secondary,PaddleOCR-VL,image,400,50,0.070000000000000007,0.039,0.105625,10000,42,cluster percentile bootstrap
-Real combined,NED,Dates,secondary,PaddleOCR-VL,origin,400,50,0.070000000000000007,0.039,0.105625,10000,42,cluster percentile bootstrap
-Real combined,NED,ID,secondary,DeepSeek-OCR,image,400,50,0.1457142857142856,0.084276785714285707,0.2153571428571428,10000,42,cluster percentile bootstrap
-Real combined,NED,ID,secondary,DeepSeek-OCR,origin,400,50,0.14571428571428571,0.084276785714285707,0.2153571428571428,10000,42,cluster percentile bootstrap
-Real combined,NED,ID,secondary,MinerU2.5,image,400,50,0.0403571428571428,0.011428571428571401,0.086071428571428493,10000,42,cluster percentile bootstrap
-Real combined,NED,ID,secondary,MinerU2.5,origin,400,50,0.0403571428571428,0.011428571428571401,0.086071428571428493,10000,42,cluster percentile bootstrap
-Real combined,NED,ID,secondary,PaddleOCR-VL,image,400,50,0.22714285714285709,0.14499999999999999,0.31642857142857139,10000,42,cluster percentile bootstrap
-Real combined,NED,ID,secondary,PaddleOCR-VL,origin,400,50,0.22714285714285709,0.14499999999999999,0.31642857142857139,10000,42,cluster percentile bootstrap
-Real combined,EMA,Overall,primary,DeepSeek-OCR,image,400,50,77.142857142857153,71.5,82.142857142857139,10000,42,cluster percentile bootstrap
-Real combined,EMA,Overall,primary,DeepSeek-OCR,origin,400,50,77.142857142857153,71.5,82.142857142857139,10000,42,cluster percentile bootstrap
-Real combined,EMA,Overall,primary,MinerU2.5,image,400,50,92.857142857142847,90.178571428571445,95.321428571428584,10000,42,cluster percentile bootstrap
-Real combined,EMA,Overall,primary,MinerU2.5,origin,400,50,92.857142857142847,90.178571428571445,95.321428571428584,10000,42,cluster percentile bootstrap
-Real combined,EMA,Overall,primary,PaddleOCR-VL,image,400,50,85.928571428571431,81.142857142857139,90.178571428571416,10000,42,cluster percentile bootstrap
-Real combined,EMA,Overall,primary,PaddleOCR-VL,origin,400,50,85.928571428571431,81.142857142857139,90.178571428571416,10000,42,cluster percentile bootstrap
-Real combined,EMA,Text,secondary,DeepSeek-OCR,image,400,50,75.5,69.1875,81.3125,10000,42,cluster percentile bootstrap
-Real combined,EMA,Text,secondary,DeepSeek-OCR,origin,400,50,75.5,69.1875,81.3125,10000,42,cluster percentile bootstrap
-Real combined,EMA,Text,secondary,MinerU2.5,image,400,50,93.5,90.125,96.5,10000,42,cluster percentile bootstrap
-Real combined,EMA,Text,secondary,MinerU2.5,origin,400,50,93.5,90.125,96.5,10000,42,cluster percentile bootstrap
-Real combined,EMA,Text,secondary,PaddleOCR-VL,image,400,50,87.9375,82.6875,92.5625,10000,42,cluster percentile bootstrap
-Real combined,EMA,Text,secondary,PaddleOCR-VL,origin,400,50,87.9375,82.6875,92.5625,10000,42,cluster percentile bootstrap
-Real combined,EMA,Dates,secondary,DeepSeek-OCR,image,400,50,81.375,74.375,88,10000,42,cluster percentile bootstrap
-Real combined,EMA,Dates,secondary,DeepSeek-OCR,origin,400,50,81.375,74.375,88,10000,42,cluster percentile bootstrap
-Real combined,EMA,Dates,secondary,MinerU2.5,image,400,50,92.375,88,96.25,10000,42,cluster percentile bootstrap
-Real combined,EMA,Dates,secondary,MinerU2.5,origin,400,50,92.375,88,96.25,10000,42,cluster percentile bootstrap
-Real combined,EMA,Dates,secondary,PaddleOCR-VL,image,400,50,89.875,84.75,94.5,10000,42,cluster percentile bootstrap
-Real combined,EMA,Dates,secondary,PaddleOCR-VL,origin,400,50,89.875,84.75,94.5,10000,42,cluster percentile bootstrap
-Real combined,EMA,ID,secondary,DeepSeek-OCR,image,400,50,75.25,65.5,84.5,10000,42,cluster percentile bootstrap
-Real combined,EMA,ID,secondary,DeepSeek-OCR,origin,400,50,75.25,65.5,84.5,10000,42,cluster percentile bootstrap
-Real combined,EMA,ID,secondary,MinerU2.5,image,400,50,91.25,84,97,10000,42,cluster percentile bootstrap
-Real combined,EMA,ID,secondary,MinerU2.5,origin,400,50,91.25,84,97,10000,42,cluster percentile bootstrap
-Real combined,EMA,ID,secondary,PaddleOCR-VL,image,400,50,70,59.5,80,10000,42,cluster percentile bootstrap
-Real combined,EMA,ID,secondary,PaddleOCR-VL,origin,400,50,70,59.5,80,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Overall,primary,DeepSeek-OCR,image,800,100,0.10986991579848721,0.099898601844583906,0.11973419604948619,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Overall,primary,DeepSeek-OCR,origin,800,100,0.10986991579848721,0.099898601844583906,0.11973419604948619,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Overall,primary,MinerU2.5,image,800,100,0.0014364712376792,0.00099263567570089992,0.0019749850402718998,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Overall,primary,MinerU2.5,origin,800,100,0.0014364712376792,0.00099263567570089992,0.0019749850402718998,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Overall,primary,PaddleOCR-VL,image,800,100,0.1660500637755101,0.15439112723214279,0.17770026452342291,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Overall,primary,PaddleOCR-VL,origin,800,100,0.1660500637755101,0.15439112723214279,0.17770026452342291,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Text,secondary,DeepSeek-OCR,image,800,100,0.12664735264735261,0.1156590653487137,0.1374682832792207,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Text,secondary,DeepSeek-OCR,origin,800,100,0.12664735264735261,0.1156590653487137,0.1374682832792207,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Text,secondary,MinerU2.5,image,800,100,0.0024513246659385998,0.0016731789216451001,0.0033960879258097998,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Text,secondary,MinerU2.5,origin,800,100,0.0024513246659385998,0.0016731789216451001,0.0033960879258097998,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Text,secondary,PaddleOCR-VL,image,800,100,0.094337611607142796,0.075554658329951299,0.11353697493912331,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Text,secondary,PaddleOCR-VL,origin,800,100,0.094337611607142796,0.075554658329951299,0.11353697493912331,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Dates,secondary,DeepSeek-OCR,image,800,100,0.0081250000000000003,0.0031250000000000002,0.014375000000000001,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Dates,secondary,DeepSeek-OCR,origin,800,100,0.0081250000000000003,0.0031250000000000002,0.014375000000000001,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Dates,secondary,MinerU2.5,image,800,100,0.000125,0,0.00031250000000000001,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Dates,secondary,MinerU2.5,origin,800,100,0.000125,0,0.00031250000000000001,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Dates,secondary,PaddleOCR-VL,image,800,100,0.36562499999999998,0.34375,0.38624999999999998,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,Dates,secondary,PaddleOCR-VL,origin,800,100,0.36562499999999998,0.34375,0.38624999999999998,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,ID,secondary,DeepSeek-OCR,image,800,100,0.24625,0.21249999999999999,0.28125,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,ID,secondary,DeepSeek-OCR,origin,800,100,0.24625,0.21249999999999999,0.28125,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,ID,secondary,MinerU2.5,image,800,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,ID,secondary,MinerU2.5,origin,800,100,0,0,0,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,ID,secondary,PaddleOCR-VL,image,800,100,0.053749999999999999,0.033750000000000002,0.077499999999999999,10000,42,cluster percentile bootstrap
-Synthetic combined,NED,ID,secondary,PaddleOCR-VL,origin,800,100,0.053749999999999999,0.033750000000000002,0.077499999999999999,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Overall,primary,DeepSeek-OCR,image,800,100,87.357142857142861,86.232142857142847,88.482142857142861,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Overall,primary,DeepSeek-OCR,origin,800,100,87.357142857142861,86.232142857142847,88.482142857142861,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Overall,primary,MinerU2.5,image,800,100,98.875,98.589285714285722,99.142857142857139,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Overall,primary,MinerU2.5,origin,800,100,98.875,98.589285714285722,99.142857142857139,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Overall,primary,PaddleOCR-VL,image,800,100,81.803571428571416,80.339285714285694,83.285714285714292,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Overall,primary,PaddleOCR-VL,origin,800,100,81.803571428571416,80.339285714285694,83.285714285714292,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Text,secondary,DeepSeek-OCR,image,800,100,84.4375,82.90625,85.90625,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Text,secondary,DeepSeek-OCR,origin,800,100,84.4375,82.90625,85.90625,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Text,secondary,MinerU2.5,image,800,100,98.09375,97.59375,98.5625,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Text,secondary,MinerU2.5,origin,800,100,98.09375,97.59375,98.5625,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Text,secondary,PaddleOCR-VL,image,800,100,87.78125,85.15625,90.28125,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Text,secondary,PaddleOCR-VL,origin,800,100,87.78125,85.15625,90.28125,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Dates,secondary,DeepSeek-OCR,image,800,100,99.1875,98.5625,99.6875,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Dates,secondary,DeepSeek-OCR,origin,800,100,99.1875,98.5625,99.6875,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Dates,secondary,MinerU2.5,image,800,100,99.875,99.6875,100,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Dates,secondary,MinerU2.5,origin,800,100,99.875,99.6875,100,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Dates,secondary,PaddleOCR-VL,image,800,100,63.4375,61.375,65.625,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,Dates,secondary,PaddleOCR-VL,origin,800,100,63.4375,61.375,65.625,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,ID,secondary,DeepSeek-OCR,image,800,100,75.375,71.875,78.75,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,ID,secondary,DeepSeek-OCR,origin,800,100,75.375,71.875,78.75,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,ID,secondary,MinerU2.5,image,800,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,ID,secondary,MinerU2.5,origin,800,100,100,100,100,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,ID,secondary,PaddleOCR-VL,image,800,100,94.625,92.25,96.625,10000,42,cluster percentile bootstrap
-Synthetic combined,EMA,ID,secondary,PaddleOCR-VL,origin,800,100,94.625,92.25,96.625,10000,42,cluster percentile bootstrap
+Real original,NED,Overall,primary,DeepSeek-OCR 2,image,50,50,0.22214646464646459,0.13227642238713661,0.32213107606679031,10000,42,cluster percentile bootstrap
+Real original,NED,Overall,primary,DeepSeek-OCR 2,origin,50,50,0.22214646464646459,0.13227642238713661,0.32213107606679031,10000,42,cluster percentile bootstrap
+Real original,NED,Overall,primary,MinerU2.5-Pro,image,50,50,0.017111111111111001,0.0056337868480725002,0.032343693310657499,10000,42,cluster percentile bootstrap
+Real original,NED,Overall,primary,MinerU2.5-Pro,origin,50,50,0.017111111111111001,0.0056337868480725002,0.032343693310657499,10000,42,cluster percentile bootstrap
+Real original,NED,Overall,primary,PaddleOCR-VL-1.6,image,50,50,0.096737761771375094,0.056157100340135997,0.14557782613045209,10000,42,cluster percentile bootstrap
+Real original,NED,Overall,primary,PaddleOCR-VL-1.6,origin,50,50,0.096737761771375094,0.056157100340135997,0.14557782613045209,10000,42,cluster percentile bootstrap
+Real original,NED,Text,secondary,DeepSeek-OCR 2,image,50,50,0.25325631313131308,0.16268617424242421,0.35350208333333327,10000,42,cluster percentile bootstrap
+Real original,NED,Text,secondary,DeepSeek-OCR 2,origin,50,50,0.25325631313131308,0.16268617424242421,0.35350208333333327,10000,42,cluster percentile bootstrap
+Real original,NED,Text,secondary,MinerU2.5-Pro,image,50,50,0.0133015873015872,0.0017430555555554999,0.034367757936507898,10000,42,cluster percentile bootstrap
+Real original,NED,Text,secondary,MinerU2.5-Pro,origin,50,50,0.0133015873015872,0.0017430555555554999,0.034367757936507898,10000,42,cluster percentile bootstrap
+Real original,NED,Text,secondary,PaddleOCR-VL-1.6,image,50,50,0.074933940242763702,0.0325337549603174,0.12642831028244619,10000,42,cluster percentile bootstrap
+Real original,NED,Text,secondary,PaddleOCR-VL-1.6,origin,50,50,0.074933940242763702,0.0325337549603174,0.12642831028244619,10000,42,cluster percentile bootstrap
+Real original,NED,Dates,secondary,DeepSeek-OCR 2,image,50,50,0.17100000000000001,0.074999999999999997,0.27300000000000002,10000,42,cluster percentile bootstrap
+Real original,NED,Dates,secondary,DeepSeek-OCR 2,origin,50,50,0.17100000000000001,0.074999999999999997,0.27300000000000002,10000,42,cluster percentile bootstrap
+Real original,NED,Dates,secondary,MinerU2.5-Pro,image,50,50,0.019,0.0040000000000000001,0.042999999999999997,10000,42,cluster percentile bootstrap
+Real original,NED,Dates,secondary,MinerU2.5-Pro,origin,50,50,0.019,0.0040000000000000001,0.042999999999999997,10000,42,cluster percentile bootstrap
+Real original,NED,Dates,secondary,PaddleOCR-VL-1.6,image,50,50,0.063,0.021000000000000001,0.114,10000,42,cluster percentile bootstrap
+Real original,NED,Dates,secondary,PaddleOCR-VL-1.6,origin,50,50,0.063,0.021000000000000001,0.114,10000,42,cluster percentile bootstrap
+Real original,NED,ID,secondary,DeepSeek-OCR 2,image,50,50,0.20000000000000001,0.1028571428571428,0.3085714285714285,10000,42,cluster percentile bootstrap
+Real original,NED,ID,secondary,DeepSeek-OCR 2,origin,50,50,0.20000000000000001,0.1028571428571428,0.3085714285714285,10000,42,cluster percentile bootstrap
+Real original,NED,ID,secondary,MinerU2.5-Pro,image,50,50,0.028571428571428501,0.0028571428571427999,0.074285714285714205,10000,42,cluster percentile bootstrap
+Real original,NED,ID,secondary,MinerU2.5-Pro,origin,50,50,0.028571428571428501,0.0028571428571427999,0.074285714285714205,10000,42,cluster percentile bootstrap
+Real original,NED,ID,secondary,PaddleOCR-VL-1.6,image,50,50,0.25142857142857139,0.14000000000000001,0.37428571428571422,10000,42,cluster percentile bootstrap
+Real original,NED,ID,secondary,PaddleOCR-VL-1.6,origin,50,50,0.25142857142857139,0.14000000000000001,0.37428571428571422,10000,42,cluster percentile bootstrap
+Real original,EMA,Overall,primary,DeepSeek-OCR 2,image,50,50,72.857142857142861,63.142857142857146,81.428571428571431,10000,42,cluster percentile bootstrap
+Real original,EMA,Overall,primary,DeepSeek-OCR 2,origin,50,50,72.857142857142861,63.142857142857146,81.428571428571431,10000,42,cluster percentile bootstrap
+Real original,EMA,Overall,primary,MinerU2.5-Pro,image,50,50,94,91.142857142857153,96.571428571428555,10000,42,cluster percentile bootstrap
+Real original,EMA,Overall,primary,MinerU2.5-Pro,origin,50,50,94,91.142857142857153,96.571428571428555,10000,42,cluster percentile bootstrap
+Real original,EMA,Overall,primary,PaddleOCR-VL-1.6,image,50,50,85.714285714285694,79.428571428571431,91.142857142857139,10000,42,cluster percentile bootstrap
+Real original,EMA,Overall,primary,PaddleOCR-VL-1.6,origin,50,50,85.714285714285708,79.428571428571431,91.142857142857139,10000,42,cluster percentile bootstrap
+Real original,EMA,Text,secondary,DeepSeek-OCR 2,image,50,50,72,62,81.5,10000,42,cluster percentile bootstrap
+Real original,EMA,Text,secondary,DeepSeek-OCR 2,origin,50,50,72,62,81.5,10000,42,cluster percentile bootstrap
+Real original,EMA,Text,secondary,MinerU2.5-Pro,image,50,50,95,91.5,98,10000,42,cluster percentile bootstrap
+Real original,EMA,Text,secondary,MinerU2.5-Pro,origin,50,50,95,91.5,98,10000,42,cluster percentile bootstrap
+Real original,EMA,Text,secondary,PaddleOCR-VL-1.6,image,50,50,87,80,93,10000,42,cluster percentile bootstrap
+Real original,EMA,Text,secondary,PaddleOCR-VL-1.6,origin,50,50,87,80,93,10000,42,cluster percentile bootstrap
+Real original,EMA,Dates,secondary,DeepSeek-OCR 2,image,50,50,76,65,86,10000,42,cluster percentile bootstrap
+Real original,EMA,Dates,secondary,DeepSeek-OCR 2,origin,50,50,76,65,86,10000,42,cluster percentile bootstrap
+Real original,EMA,Dates,secondary,MinerU2.5-Pro,image,50,50,93,88,97,10000,42,cluster percentile bootstrap
+Real original,EMA,Dates,secondary,MinerU2.5-Pro,origin,50,50,93,88,97,10000,42,cluster percentile bootstrap
+Real original,EMA,Dates,secondary,PaddleOCR-VL-1.6,image,50,50,92,86,97,10000,42,cluster percentile bootstrap
+Real original,EMA,Dates,secondary,PaddleOCR-VL-1.6,origin,50,50,92,86,97,10000,42,cluster percentile bootstrap
+Real original,EMA,ID,secondary,DeepSeek-OCR 2,image,50,50,70,58,82,10000,42,cluster percentile bootstrap
+Real original,EMA,ID,secondary,DeepSeek-OCR 2,origin,50,50,70,58,82,10000,42,cluster percentile bootstrap
+Real original,EMA,ID,secondary,MinerU2.5-Pro,image,50,50,92,84,98,10000,42,cluster percentile bootstrap
+Real original,EMA,ID,secondary,MinerU2.5-Pro,origin,50,50,92,84,98,10000,42,cluster percentile bootstrap
+Real original,EMA,ID,secondary,PaddleOCR-VL-1.6,image,50,50,68,54,80,10000,42,cluster percentile bootstrap
+Real original,EMA,ID,secondary,PaddleOCR-VL-1.6,origin,50,50,68,54,80,10000,42,cluster percentile bootstrap
+Real augmented,NED,Overall,primary,DeepSeek-OCR 2,image,350,50,0.15704252109557909,0.1132306598394742,0.21040006735645511,10000,42,cluster percentile bootstrap
+Real augmented,NED,Overall,primary,DeepSeek-OCR 2,origin,350,50,0.15704252109557909,0.1132306598394742,0.21040006735645511,10000,42,cluster percentile bootstrap
+Real augmented,NED,Overall,primary,MinerU2.5-Pro,image,350,50,0.0236290466061111,0.011898875715699701,0.037362669591646101,10000,42,cluster percentile bootstrap
+Real augmented,NED,Overall,primary,MinerU2.5-Pro,origin,350,50,0.0236290466061111,0.011898875715699701,0.037362669591646101,10000,42,cluster percentile bootstrap
+Real augmented,NED,Overall,primary,PaddleOCR-VL-1.6,image,350,50,0.091847466732631305,0.061506591060500097,0.1271652661329617,10000,42,cluster percentile bootstrap
+Real augmented,NED,Overall,primary,PaddleOCR-VL-1.6,origin,350,50,0.091847466732631194,0.061506591060500097,0.1271652661329617,10000,42,cluster percentile bootstrap
+Real augmented,NED,Text,secondary,DeepSeek-OCR 2,image,350,50,0.1941642863285665,0.14795488176730021,0.24821518515799459,10000,42,cluster percentile bootstrap
+Real augmented,NED,Text,secondary,DeepSeek-OCR 2,origin,350,50,0.1941642863285665,0.14795488176730021,0.24821518515799451,10000,42,cluster percentile bootstrap
+Real augmented,NED,Text,secondary,MinerU2.5-Pro,image,350,50,0.021840627479061701,0.0089340906757439005,0.038271822040219498,10000,42,cluster percentile bootstrap
+Real augmented,NED,Text,secondary,MinerU2.5-Pro,origin,350,50,0.021840627479061701,0.0089340906757439005,0.038271822040219498,10000,42,cluster percentile bootstrap
+Real augmented,NED,Text,secondary,PaddleOCR-VL-1.6,image,350,50,0.069314699435165994,0.040995709921497703,0.1020778680324877,10000,42,cluster percentile bootstrap
+Real augmented,NED,Text,secondary,PaddleOCR-VL-1.6,origin,350,50,0.069314699435165994,0.040995709921497703,0.1020778680324877,10000,42,cluster percentile bootstrap
+Real augmented,NED,Dates,secondary,DeepSeek-OCR 2,image,350,50,0.092340659340659298,0.0471964285714285,0.14801153846153839,10000,42,cluster percentile bootstrap
+Real augmented,NED,Dates,secondary,DeepSeek-OCR 2,origin,350,50,0.092340659340659298,0.0471964285714285,0.14801153846153839,10000,42,cluster percentile bootstrap
+Real augmented,NED,Dates,secondary,MinerU2.5-Pro,image,350,50,0.017999999999999999,0.0065714285714284998,0.0328571428571428,10000,42,cluster percentile bootstrap
+Real augmented,NED,Dates,secondary,MinerU2.5-Pro,origin,350,50,0.017999999999999999,0.0065714285714284998,0.0328571428571428,10000,42,cluster percentile bootstrap
+Real augmented,NED,Dates,secondary,PaddleOCR-VL-1.6,image,350,50,0.070999999999999994,0.040000000000000001,0.1064285714285714,10000,42,cluster percentile bootstrap
+Real augmented,NED,Dates,secondary,PaddleOCR-VL-1.6,origin,350,50,0.070999999999999994,0.040000000000000001,0.1064285714285714,10000,42,cluster percentile bootstrap
+Real augmented,NED,ID,secondary,DeepSeek-OCR 2,image,350,50,0.13795918367346929,0.077142857142857096,0.20693877551020409,10000,42,cluster percentile bootstrap
+Real augmented,NED,ID,secondary,DeepSeek-OCR 2,origin,350,50,0.13795918367346929,0.077142857142857096,0.20693877551020401,10000,42,cluster percentile bootstrap
+Real augmented,NED,ID,secondary,MinerU2.5-Pro,image,350,50,0.042040816326530603,0.0122448979591836,0.088163265306122396,10000,42,cluster percentile bootstrap
+Real augmented,NED,ID,secondary,MinerU2.5-Pro,origin,350,50,0.042040816326530603,0.0122448979591836,0.088163265306122396,10000,42,cluster percentile bootstrap
+Real augmented,NED,ID,secondary,PaddleOCR-VL-1.6,image,350,50,0.22367346938775509,0.14326530612244889,0.31062244897959168,10000,42,cluster percentile bootstrap
+Real augmented,NED,ID,secondary,PaddleOCR-VL-1.6,origin,350,50,0.22367346938775501,0.14326530612244889,0.31062244897959168,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Overall,primary,DeepSeek-OCR 2,image,350,50,77.755102040816311,72.447959183673461,82.408163265306129,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Overall,primary,DeepSeek-OCR 2,origin,350,50,77.755102040816325,72.447959183673461,82.408163265306115,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Overall,primary,MinerU2.5-Pro,image,350,50,92.693877551020407,90,95.183673469387756,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Overall,primary,MinerU2.5-Pro,origin,350,50,92.693877551020407,90,95.183673469387756,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Overall,primary,PaddleOCR-VL-1.6,image,350,50,85.959183673469383,81.306122448979593,90.122448979591837,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Overall,primary,PaddleOCR-VL-1.6,origin,350,50,85.959183673469383,81.306122448979593,90.122448979591823,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Text,secondary,DeepSeek-OCR 2,image,350,50,76,69.928571428571431,81.501785714285688,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Text,secondary,DeepSeek-OCR 2,origin,350,50,76,69.928571428571416,81.501785714285688,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Text,secondary,MinerU2.5-Pro,image,350,50,93.285714285714278,89.928571428571431,96.285714285714278,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Text,secondary,MinerU2.5-Pro,origin,350,50,93.285714285714278,89.928571428571416,96.285714285714278,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Text,secondary,PaddleOCR-VL-1.6,image,350,50,88.071428571428569,82.928571428571431,92.642857142857139,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Text,secondary,PaddleOCR-VL-1.6,origin,350,50,88.071428571428555,82.928571428571431,92.642857142857139,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Dates,secondary,DeepSeek-OCR 2,image,350,50,82.142857142857139,75.428571428571431,88.428571428571431,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Dates,secondary,DeepSeek-OCR 2,origin,350,50,82.142857142857139,75.428571428571431,88.428571428571431,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Dates,secondary,MinerU2.5-Pro,image,350,50,92.285714285714278,87.857142857142861,96.142857142857139,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Dates,secondary,MinerU2.5-Pro,origin,350,50,92.285714285714278,87.857142857142861,96.142857142857139,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Dates,secondary,PaddleOCR-VL-1.6,image,350,50,89.571428571428569,84.285714285714292,94.142857142857139,10000,42,cluster percentile bootstrap
+Real augmented,EMA,Dates,secondary,PaddleOCR-VL-1.6,origin,350,50,89.571428571428569,84.285714285714292,94.142857142857153,10000,42,cluster percentile bootstrap
+Real augmented,EMA,ID,secondary,DeepSeek-OCR 2,image,350,50,76,66.285714285714292,85.428571428571431,10000,42,cluster percentile bootstrap
+Real augmented,EMA,ID,secondary,DeepSeek-OCR 2,origin,350,50,76.000000000000014,66.285714285714278,85.428571428571416,10000,42,cluster percentile bootstrap
+Real augmented,EMA,ID,secondary,MinerU2.5-Pro,image,350,50,91.142857142857139,84,96.857142857142861,10000,42,cluster percentile bootstrap
+Real augmented,EMA,ID,secondary,MinerU2.5-Pro,origin,350,50,91.142857142857139,83.999999999999986,96.857142857142861,10000,42,cluster percentile bootstrap
+Real augmented,EMA,ID,secondary,PaddleOCR-VL-1.6,image,350,50,70.285714285714292,60,80.285714285714292,10000,42,cluster percentile bootstrap
+Real augmented,EMA,ID,secondary,PaddleOCR-VL-1.6,origin,350,50,70.285714285714292,60,80.285714285714278,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Overall,primary,DeepSeek-OCR 2,image,100,100,0.14007989629418191,0.1179795668617097,0.16228165584415569,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Overall,primary,DeepSeek-OCR 2,origin,100,100,0.14007989629418191,0.1179795668617097,0.16228165584415569,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Overall,primary,MinerU2.5-Pro,image,100,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Overall,primary,MinerU2.5-Pro,origin,100,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Overall,primary,PaddleOCR-VL-1.6,image,100,100,0.16837662337662329,0.15111655844155841,0.1852211038961038,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Overall,primary,PaddleOCR-VL-1.6,origin,100,100,0.16837662337662329,0.15111655844155841,0.1852211038961038,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Text,secondary,DeepSeek-OCR 2,image,100,100,0.17013981851481849,0.14590837912087909,0.19391874999999989,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Text,secondary,DeepSeek-OCR 2,origin,100,100,0.17013981851481849,0.14590837912087909,0.19391874999999989,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Text,secondary,MinerU2.5-Pro,image,100,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Text,secondary,MinerU2.5-Pro,origin,100,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Text,secondary,PaddleOCR-VL-1.6,image,100,100,0.084659090909090906,0.062056818181818102,0.1077397727272727,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Text,secondary,PaddleOCR-VL-1.6,origin,100,100,0.084659090909090906,0.062056818181818102,0.1077397727272727,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Dates,secondary,DeepSeek-OCR 2,image,100,100,0.02,0.0050000000000000001,0.040000000000000001,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Dates,secondary,DeepSeek-OCR 2,origin,100,100,0.02,0.0050000000000000001,0.040000000000000001,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Dates,secondary,MinerU2.5-Pro,image,100,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Dates,secondary,MinerU2.5-Pro,origin,100,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Dates,secondary,PaddleOCR-VL-1.6,image,100,100,0.41999999999999998,0.38,0.45500000000000002,10000,42,cluster percentile bootstrap
+Synthetic original,NED,Dates,secondary,PaddleOCR-VL-1.6,origin,100,100,0.41999999999999998,0.38,0.45500000000000002,10000,42,cluster percentile bootstrap
+Synthetic original,NED,ID,secondary,DeepSeek-OCR 2,image,100,100,0.26000000000000001,0.17999999999999999,0.34999999999999998,10000,42,cluster percentile bootstrap
+Synthetic original,NED,ID,secondary,DeepSeek-OCR 2,origin,100,100,0.26000000000000001,0.17999999999999999,0.34999999999999998,10000,42,cluster percentile bootstrap
+Synthetic original,NED,ID,secondary,MinerU2.5-Pro,image,100,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic original,NED,ID,secondary,MinerU2.5-Pro,origin,100,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic original,NED,ID,secondary,PaddleOCR-VL-1.6,image,100,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic original,NED,ID,secondary,PaddleOCR-VL-1.6,origin,100,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Overall,primary,DeepSeek-OCR 2,image,100,100,84.142857142857153,81.857142857142833,86.571428571428555,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Overall,primary,DeepSeek-OCR 2,origin,100,100,84.142857142857139,81.857142857142833,86.571428571428555,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Overall,primary,MinerU2.5-Pro,image,100,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Overall,primary,MinerU2.5-Pro,origin,100,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Overall,primary,PaddleOCR-VL-1.6,image,100,100,81.857142857142847,79.857142857142847,83.857142857142847,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Overall,primary,PaddleOCR-VL-1.6,origin,100,100,81.857142857142847,79.857142857142847,83.857142857142847,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Text,secondary,DeepSeek-OCR 2,image,100,100,79.75,77,82.5,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Text,secondary,DeepSeek-OCR 2,origin,100,100,79.75,77,82.5,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Text,secondary,MinerU2.5-Pro,image,100,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Text,secondary,MinerU2.5-Pro,origin,100,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Text,secondary,PaddleOCR-VL-1.6,image,100,100,89.25,86.5,92,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Text,secondary,PaddleOCR-VL-1.6,origin,100,100,89.25,86.5,92,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Dates,secondary,DeepSeek-OCR 2,image,100,100,98,96,99.5,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Dates,secondary,DeepSeek-OCR 2,origin,100,100,98,96,99.5,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Dates,secondary,MinerU2.5-Pro,image,100,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Dates,secondary,MinerU2.5-Pro,origin,100,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Dates,secondary,PaddleOCR-VL-1.6,image,100,100,58,54.5,62,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,Dates,secondary,PaddleOCR-VL-1.6,origin,100,100,58,54.5,62,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,ID,secondary,DeepSeek-OCR 2,image,100,100,74,65,82,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,ID,secondary,DeepSeek-OCR 2,origin,100,100,74,65,82,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,ID,secondary,MinerU2.5-Pro,image,100,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,ID,secondary,MinerU2.5-Pro,origin,100,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,ID,secondary,PaddleOCR-VL-1.6,image,100,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic original,EMA,ID,secondary,PaddleOCR-VL-1.6,origin,100,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Overall,primary,DeepSeek-OCR 2,image,700,100,0.1055542042991022,0.095197810055590595,0.1156903448592223,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Overall,primary,DeepSeek-OCR 2,origin,700,100,0.1055542042991022,0.095197810055590595,0.1156903448592223,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Overall,primary,MinerU2.5-Pro,image,700,100,0.0016416814144905,0.0011344407722295999,0.0022571257603106998,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Overall,primary,MinerU2.5-Pro,origin,700,100,0.0016416814144905,0.0011344407722295999,0.0022571257603106998,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Overall,primary,PaddleOCR-VL-1.6,image,700,100,0.16571769811820819,0.1543753636032334,0.17710999204876751,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Overall,primary,PaddleOCR-VL-1.6,origin,700,100,0.1657176981182083,0.1543753636032334,0.1771099920487674,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Text,secondary,DeepSeek-OCR 2,image,700,100,0.12043414323771461,0.10923557134829449,0.13143315337935871,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Text,secondary,DeepSeek-OCR 2,origin,700,100,0.12043414323771461,0.10923557134829449,0.13143315337935871,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Text,secondary,MinerU2.5-Pro,image,700,100,0.0028015139039298002,0.0019122044818801001,0.0038812433437827002,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Text,secondary,MinerU2.5-Pro,origin,700,100,0.0028015139039298002,0.0019122044818801001,0.0038812433437827002,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Text,secondary,PaddleOCR-VL-1.6,image,700,100,0.095720257421150201,0.077157476229127997,0.1146597141697588,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Text,secondary,PaddleOCR-VL-1.6,origin,700,100,0.095720257421150201,0.077157476229127997,0.1146597141697588,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Dates,secondary,DeepSeek-OCR 2,image,700,100,0.0064285714285713998,0.0021428571428571,0.012142857142857099,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Dates,secondary,DeepSeek-OCR 2,origin,700,100,0.0064285714285713998,0.0021428571428571,0.012142857142857099,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Dates,secondary,MinerU2.5-Pro,image,700,100,0.00014285714285709999,0,0.00035714285714280001,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Dates,secondary,MinerU2.5-Pro,origin,700,100,0.00014285714285709999,0,0.00035714285714280001,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Dates,secondary,PaddleOCR-VL-1.6,image,700,100,0.35785714285714287,0.33642857142857141,0.37928571428571428,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,Dates,secondary,PaddleOCR-VL-1.6,origin,700,100,0.35785714285714287,0.33642857142857141,0.37928571428571412,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,ID,secondary,DeepSeek-OCR 2,image,700,100,0.24428571428571419,0.2071428571428571,0.28142857142857142,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,ID,secondary,DeepSeek-OCR 2,origin,700,100,0.24428571428571419,0.20714285714285699,0.28142857142857131,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,ID,secondary,MinerU2.5-Pro,image,700,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,ID,secondary,MinerU2.5-Pro,origin,700,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,ID,secondary,PaddleOCR-VL-1.6,image,700,100,0.061428571428571402,0.0385714285714285,0.088571428571428495,10000,42,cluster percentile bootstrap
+Synthetic augmented,NED,ID,secondary,PaddleOCR-VL-1.6,origin,700,100,0.061428571428571402,0.0385714285714285,0.088571428571428495,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Overall,primary,DeepSeek-OCR 2,image,700,100,87.81632653061223,86.673469387755091,88.979591836734684,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Overall,primary,DeepSeek-OCR 2,origin,700,100,87.816326530612201,86.673469387755091,88.979591836734684,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Overall,primary,MinerU2.5-Pro,image,700,100,98.714285714285722,98.387755102040799,99.020408163265301,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Overall,primary,MinerU2.5-Pro,origin,700,100,98.714285714285722,98.387755102040799,99.020408163265316,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Overall,primary,PaddleOCR-VL-1.6,image,700,100,81.795918367346943,80.34693877551021,83.265306122448976,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Overall,primary,PaddleOCR-VL-1.6,origin,700,100,81.795918367346928,80.346938775510182,83.265306122448962,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Text,secondary,DeepSeek-OCR 2,image,700,100,85.107142857142861,83.571428571428569,86.607142857142861,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Text,secondary,DeepSeek-OCR 2,origin,700,100,85.107142857142847,83.571428571428584,86.607142857142847,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Text,secondary,MinerU2.5-Pro,image,700,100,97.821428571428555,97.25,98.357142857142861,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Text,secondary,MinerU2.5-Pro,origin,700,100,97.821428571428555,97.25,98.357142857142847,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Text,secondary,PaddleOCR-VL-1.6,image,700,100,87.571428571428569,84.964285714285708,90.071428571428569,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Text,secondary,PaddleOCR-VL-1.6,origin,700,100,87.571428571428569,84.964285714285708,90.071428571428569,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Dates,secondary,DeepSeek-OCR 2,image,700,100,99.357142857142861,98.785714285714278,99.785714285714278,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Dates,secondary,DeepSeek-OCR 2,origin,700,100,99.357142857142861,98.785714285714278,99.785714285714278,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Dates,secondary,MinerU2.5-Pro,image,700,100,99.857142857142861,99.642857142857139,100,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Dates,secondary,MinerU2.5-Pro,origin,700,100,99.857142857142861,99.642857142857139,100,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Dates,secondary,PaddleOCR-VL-1.6,image,700,100,64.214285714285708,62.071428571428569,66.357142857142861,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,Dates,secondary,PaddleOCR-VL-1.6,origin,700,100,64.214285714285722,62.071428571428577,66.357142857142875,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,ID,secondary,DeepSeek-OCR 2,image,700,100,75.571428571428569,71.857142857142861,79.285714285714292,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,ID,secondary,DeepSeek-OCR 2,origin,700,100,75.571428571428569,71.857142857142847,79.285714285714278,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,ID,secondary,MinerU2.5-Pro,image,700,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,ID,secondary,MinerU2.5-Pro,origin,700,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,ID,secondary,PaddleOCR-VL-1.6,image,700,100,93.857142857142861,91.142857142857139,96.142857142857139,10000,42,cluster percentile bootstrap
+Synthetic augmented,EMA,ID,secondary,PaddleOCR-VL-1.6,origin,700,100,93.857142857142847,91.142857142857153,96.142857142857153,10000,42,cluster percentile bootstrap
+Real combined,NED,Overall,primary,DeepSeek-OCR 2,image,400,50,0.16518051403943981,0.1174305537905721,0.2212754365271288,10000,42,cluster percentile bootstrap
+Real combined,NED,Overall,primary,DeepSeek-OCR 2,origin,400,50,0.16518051403943981,0.1174305537905721,0.2212754365271288,10000,42,cluster percentile bootstrap
+Real combined,NED,Overall,primary,MinerU2.5-Pro,image,400,50,0.022814304669236101,0.011296395718375001,0.036537697776478903,10000,42,cluster percentile bootstrap
+Real combined,NED,Overall,primary,MinerU2.5-Pro,origin,400,50,0.022814304669236,0.011296395718375001,0.036537697776478903,10000,42,cluster percentile bootstrap
+Real combined,NED,Overall,primary,PaddleOCR-VL-1.6,image,400,50,0.092458753612474201,0.061801757962953799,0.12838654975485461,10000,42,cluster percentile bootstrap
+Real combined,NED,Overall,primary,PaddleOCR-VL-1.6,origin,400,50,0.092458753612474201,0.061801757962953799,0.12838654975485461,10000,42,cluster percentile bootstrap
+Real combined,NED,Text,secondary,DeepSeek-OCR 2,image,400,50,0.2015507896789098,0.1516299288844325,0.25828141132985788,10000,42,cluster percentile bootstrap
+Real combined,NED,Text,secondary,DeepSeek-OCR 2,origin,400,50,0.2015507896789098,0.1516299288844325,0.25828141132985788,10000,42,cluster percentile bootstrap
+Real combined,NED,Text,secondary,MinerU2.5-Pro,image,400,50,0.020773247456877399,0.0081520275297619002,0.037720517813759201,10000,42,cluster percentile bootstrap
+Real combined,NED,Text,secondary,MinerU2.5-Pro,origin,400,50,0.020773247456877399,0.0081520275297619002,0.037720517813759201,10000,42,cluster percentile bootstrap
+Real combined,NED,Text,secondary,PaddleOCR-VL-1.6,image,400,50,0.070017104536115704,0.0416236029875965,0.1037323497561385,10000,42,cluster percentile bootstrap
+Real combined,NED,Text,secondary,PaddleOCR-VL-1.6,origin,400,50,0.070017104536115704,0.0416236029875965,0.1037323497561385,10000,42,cluster percentile bootstrap
+Real combined,NED,Dates,secondary,DeepSeek-OCR 2,image,400,50,0.10217307692307689,0.053284615384615298,0.1607694711538461,10000,42,cluster percentile bootstrap
+Real combined,NED,Dates,secondary,DeepSeek-OCR 2,origin,400,50,0.10217307692307689,0.053284615384615298,0.1607694711538461,10000,42,cluster percentile bootstrap
+Real combined,NED,Dates,secondary,MinerU2.5-Pro,image,400,50,0.018124999999999999,0.0064999999999999997,0.033875000000000002,10000,42,cluster percentile bootstrap
+Real combined,NED,Dates,secondary,MinerU2.5-Pro,origin,400,50,0.018124999999999999,0.0064999999999999997,0.033875000000000002,10000,42,cluster percentile bootstrap
+Real combined,NED,Dates,secondary,PaddleOCR-VL-1.6,image,400,50,0.070000000000000007,0.039,0.105625,10000,42,cluster percentile bootstrap
+Real combined,NED,Dates,secondary,PaddleOCR-VL-1.6,origin,400,50,0.070000000000000007,0.039,0.105625,10000,42,cluster percentile bootstrap
+Real combined,NED,ID,secondary,DeepSeek-OCR 2,image,400,50,0.1457142857142856,0.084276785714285707,0.2153571428571428,10000,42,cluster percentile bootstrap
+Real combined,NED,ID,secondary,DeepSeek-OCR 2,origin,400,50,0.14571428571428571,0.084276785714285707,0.2153571428571428,10000,42,cluster percentile bootstrap
+Real combined,NED,ID,secondary,MinerU2.5-Pro,image,400,50,0.0403571428571428,0.011428571428571401,0.086071428571428493,10000,42,cluster percentile bootstrap
+Real combined,NED,ID,secondary,MinerU2.5-Pro,origin,400,50,0.0403571428571428,0.011428571428571401,0.086071428571428493,10000,42,cluster percentile bootstrap
+Real combined,NED,ID,secondary,PaddleOCR-VL-1.6,image,400,50,0.22714285714285709,0.14499999999999999,0.31642857142857139,10000,42,cluster percentile bootstrap
+Real combined,NED,ID,secondary,PaddleOCR-VL-1.6,origin,400,50,0.22714285714285709,0.14499999999999999,0.31642857142857139,10000,42,cluster percentile bootstrap
+Real combined,EMA,Overall,primary,DeepSeek-OCR 2,image,400,50,77.142857142857153,71.5,82.142857142857139,10000,42,cluster percentile bootstrap
+Real combined,EMA,Overall,primary,DeepSeek-OCR 2,origin,400,50,77.142857142857153,71.5,82.142857142857139,10000,42,cluster percentile bootstrap
+Real combined,EMA,Overall,primary,MinerU2.5-Pro,image,400,50,92.857142857142847,90.178571428571445,95.321428571428584,10000,42,cluster percentile bootstrap
+Real combined,EMA,Overall,primary,MinerU2.5-Pro,origin,400,50,92.857142857142847,90.178571428571445,95.321428571428584,10000,42,cluster percentile bootstrap
+Real combined,EMA,Overall,primary,PaddleOCR-VL-1.6,image,400,50,85.928571428571431,81.142857142857139,90.178571428571416,10000,42,cluster percentile bootstrap
+Real combined,EMA,Overall,primary,PaddleOCR-VL-1.6,origin,400,50,85.928571428571431,81.142857142857139,90.178571428571416,10000,42,cluster percentile bootstrap
+Real combined,EMA,Text,secondary,DeepSeek-OCR 2,image,400,50,75.5,69.1875,81.3125,10000,42,cluster percentile bootstrap
+Real combined,EMA,Text,secondary,DeepSeek-OCR 2,origin,400,50,75.5,69.1875,81.3125,10000,42,cluster percentile bootstrap
+Real combined,EMA,Text,secondary,MinerU2.5-Pro,image,400,50,93.5,90.125,96.5,10000,42,cluster percentile bootstrap
+Real combined,EMA,Text,secondary,MinerU2.5-Pro,origin,400,50,93.5,90.125,96.5,10000,42,cluster percentile bootstrap
+Real combined,EMA,Text,secondary,PaddleOCR-VL-1.6,image,400,50,87.9375,82.6875,92.5625,10000,42,cluster percentile bootstrap
+Real combined,EMA,Text,secondary,PaddleOCR-VL-1.6,origin,400,50,87.9375,82.6875,92.5625,10000,42,cluster percentile bootstrap
+Real combined,EMA,Dates,secondary,DeepSeek-OCR 2,image,400,50,81.375,74.375,88,10000,42,cluster percentile bootstrap
+Real combined,EMA,Dates,secondary,DeepSeek-OCR 2,origin,400,50,81.375,74.375,88,10000,42,cluster percentile bootstrap
+Real combined,EMA,Dates,secondary,MinerU2.5-Pro,image,400,50,92.375,88,96.25,10000,42,cluster percentile bootstrap
+Real combined,EMA,Dates,secondary,MinerU2.5-Pro,origin,400,50,92.375,88,96.25,10000,42,cluster percentile bootstrap
+Real combined,EMA,Dates,secondary,PaddleOCR-VL-1.6,image,400,50,89.875,84.75,94.5,10000,42,cluster percentile bootstrap
+Real combined,EMA,Dates,secondary,PaddleOCR-VL-1.6,origin,400,50,89.875,84.75,94.5,10000,42,cluster percentile bootstrap
+Real combined,EMA,ID,secondary,DeepSeek-OCR 2,image,400,50,75.25,65.5,84.5,10000,42,cluster percentile bootstrap
+Real combined,EMA,ID,secondary,DeepSeek-OCR 2,origin,400,50,75.25,65.5,84.5,10000,42,cluster percentile bootstrap
+Real combined,EMA,ID,secondary,MinerU2.5-Pro,image,400,50,91.25,84,97,10000,42,cluster percentile bootstrap
+Real combined,EMA,ID,secondary,MinerU2.5-Pro,origin,400,50,91.25,84,97,10000,42,cluster percentile bootstrap
+Real combined,EMA,ID,secondary,PaddleOCR-VL-1.6,image,400,50,70,59.5,80,10000,42,cluster percentile bootstrap
+Real combined,EMA,ID,secondary,PaddleOCR-VL-1.6,origin,400,50,70,59.5,80,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Overall,primary,DeepSeek-OCR 2,image,800,100,0.10986991579848721,0.099898601844583906,0.11973419604948619,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Overall,primary,DeepSeek-OCR 2,origin,800,100,0.10986991579848721,0.099898601844583906,0.11973419604948619,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Overall,primary,MinerU2.5-Pro,image,800,100,0.0014364712376792,0.00099263567570089992,0.0019749850402718998,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Overall,primary,MinerU2.5-Pro,origin,800,100,0.0014364712376792,0.00099263567570089992,0.0019749850402718998,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Overall,primary,PaddleOCR-VL-1.6,image,800,100,0.1660500637755101,0.15439112723214279,0.17770026452342291,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Overall,primary,PaddleOCR-VL-1.6,origin,800,100,0.1660500637755101,0.15439112723214279,0.17770026452342291,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Text,secondary,DeepSeek-OCR 2,image,800,100,0.12664735264735261,0.1156590653487137,0.1374682832792207,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Text,secondary,DeepSeek-OCR 2,origin,800,100,0.12664735264735261,0.1156590653487137,0.1374682832792207,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Text,secondary,MinerU2.5-Pro,image,800,100,0.0024513246659385998,0.0016731789216451001,0.0033960879258097998,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Text,secondary,MinerU2.5-Pro,origin,800,100,0.0024513246659385998,0.0016731789216451001,0.0033960879258097998,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Text,secondary,PaddleOCR-VL-1.6,image,800,100,0.094337611607142796,0.075554658329951299,0.11353697493912331,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Text,secondary,PaddleOCR-VL-1.6,origin,800,100,0.094337611607142796,0.075554658329951299,0.11353697493912331,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Dates,secondary,DeepSeek-OCR 2,image,800,100,0.0081250000000000003,0.0031250000000000002,0.014375000000000001,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Dates,secondary,DeepSeek-OCR 2,origin,800,100,0.0081250000000000003,0.0031250000000000002,0.014375000000000001,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Dates,secondary,MinerU2.5-Pro,image,800,100,0.000125,0,0.00031250000000000001,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Dates,secondary,MinerU2.5-Pro,origin,800,100,0.000125,0,0.00031250000000000001,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Dates,secondary,PaddleOCR-VL-1.6,image,800,100,0.36562499999999998,0.34375,0.38624999999999998,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,Dates,secondary,PaddleOCR-VL-1.6,origin,800,100,0.36562499999999998,0.34375,0.38624999999999998,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,ID,secondary,DeepSeek-OCR 2,image,800,100,0.24625,0.21249999999999999,0.28125,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,ID,secondary,DeepSeek-OCR 2,origin,800,100,0.24625,0.21249999999999999,0.28125,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,ID,secondary,MinerU2.5-Pro,image,800,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,ID,secondary,MinerU2.5-Pro,origin,800,100,0,0,0,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,ID,secondary,PaddleOCR-VL-1.6,image,800,100,0.053749999999999999,0.033750000000000002,0.077499999999999999,10000,42,cluster percentile bootstrap
+Synthetic combined,NED,ID,secondary,PaddleOCR-VL-1.6,origin,800,100,0.053749999999999999,0.033750000000000002,0.077499999999999999,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Overall,primary,DeepSeek-OCR 2,image,800,100,87.357142857142861,86.232142857142847,88.482142857142861,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Overall,primary,DeepSeek-OCR 2,origin,800,100,87.357142857142861,86.232142857142847,88.482142857142861,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Overall,primary,MinerU2.5-Pro,image,800,100,98.875,98.589285714285722,99.142857142857139,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Overall,primary,MinerU2.5-Pro,origin,800,100,98.875,98.589285714285722,99.142857142857139,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Overall,primary,PaddleOCR-VL-1.6,image,800,100,81.803571428571416,80.339285714285694,83.285714285714292,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Overall,primary,PaddleOCR-VL-1.6,origin,800,100,81.803571428571416,80.339285714285694,83.285714285714292,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Text,secondary,DeepSeek-OCR 2,image,800,100,84.4375,82.90625,85.90625,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Text,secondary,DeepSeek-OCR 2,origin,800,100,84.4375,82.90625,85.90625,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Text,secondary,MinerU2.5-Pro,image,800,100,98.09375,97.59375,98.5625,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Text,secondary,MinerU2.5-Pro,origin,800,100,98.09375,97.59375,98.5625,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Text,secondary,PaddleOCR-VL-1.6,image,800,100,87.78125,85.15625,90.28125,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Text,secondary,PaddleOCR-VL-1.6,origin,800,100,87.78125,85.15625,90.28125,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Dates,secondary,DeepSeek-OCR 2,image,800,100,99.1875,98.5625,99.6875,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Dates,secondary,DeepSeek-OCR 2,origin,800,100,99.1875,98.5625,99.6875,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Dates,secondary,MinerU2.5-Pro,image,800,100,99.875,99.6875,100,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Dates,secondary,MinerU2.5-Pro,origin,800,100,99.875,99.6875,100,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Dates,secondary,PaddleOCR-VL-1.6,image,800,100,63.4375,61.375,65.625,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,Dates,secondary,PaddleOCR-VL-1.6,origin,800,100,63.4375,61.375,65.625,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,ID,secondary,DeepSeek-OCR 2,image,800,100,75.375,71.875,78.75,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,ID,secondary,DeepSeek-OCR 2,origin,800,100,75.375,71.875,78.75,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,ID,secondary,MinerU2.5-Pro,image,800,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,ID,secondary,MinerU2.5-Pro,origin,800,100,100,100,100,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,ID,secondary,PaddleOCR-VL-1.6,image,800,100,94.625,92.25,96.625,10000,42,cluster percentile bootstrap
+Synthetic combined,EMA,ID,secondary,PaddleOCR-VL-1.6,origin,800,100,94.625,92.25,96.625,10000,42,cluster percentile bootstrap

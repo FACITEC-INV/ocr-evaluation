@@ -8,7 +8,7 @@ import pandas as pd
 from ocr_ned_evaluation import export_reports
 from legacy_schema import english_columns
 
-MODELS = {"deepseek": "DeepSeek-OCR", "paddleocr": "PaddleOCR-VL", "mineru": "MinerU2.5"}
+from model_registry import MODELS
 DATASETS = {"original": "Real original", "aumentada": "Real augmented",
             "sintetico": "Synthetic original", "sintetico_aum": "Synthetic augmented"}
 METRICS = ["load_time_s", "gpu_load_peak_mb", "inference_time_s", "gpu_inference_peak_mb"]

@@ -1,4 +1,4 @@
-# DeepSeek-OCR-2
+# DeepSeek-OCR 2
 
 `api.py` and `app.py` use `deepseek-ai/DeepSeek-OCR-2`. The API returns a `json` list containing `raw`, `parsed`, and output diagnostics, together with benchmark metrics, the model name, and configuration.
 
@@ -24,6 +24,6 @@ Restart the API after changing variables. Smaller token limits may truncate docu
 
 The client prints the request URL, HTTP status, and full response body. It rejects incompatible responses rather than silently saving empty dictionaries. Diagnostics include raw character count, finish reason, grounding-tag presence, and empty parsed fields. Raw text without grounding tags can produce empty parsed fields because the parser expects tagged text.
 
-Historical results under `experimento/*/resultado/deepseek` belong to earlier configurations and are not recalculated. Save new runs separately and adapt the experiment evaluator's model labels and paths before comparing checkpoints. Directory names do not establish model provenance.
+The experiment author confirmed `deepseek-ai/DeepSeek-OCR-2` for the published results. Public labels now use DeepSeek-OCR 2, with legacy input aliases supported by `model_registry.json`. Local experiment paths retain `resultado/deepseek`. Store future checkpoint runs separately; the current relabeling does not recalculate existing results.
 
 Model loading and real GPU inference require target-server validation. See [shared instructions](../README.md).

@@ -20,4 +20,4 @@ Font: Times New Roman (times.ttf).
 
 ## Limitations
 
-Historical model-family labels do not establish checkpoint revisions. Existing intervals and statistics are reused as recorded; no new inferential claims are made. The manifest records their provenance. SVG preserves editable text and requires the recorded font for identical rendering.
+Model release names and Hugging Face identifiers follow the author-confirmed registry. Immutable weight commit revisions were not recorded. Existing intervals and statistics are reused as recorded; no new inferential claims are made. The manifest records their provenance. SVG preserves editable text and requires the recorded font for identical rendering.

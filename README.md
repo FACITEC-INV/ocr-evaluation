@@ -16,15 +16,25 @@ Run all commands below from `ocr-evaluation`. The experiment tools default to th
 
 | Directory | Purpose |
 | --- | --- |
-| `dev/DeepseekOcr` | DeepSeek-OCR-2 service and local inference script |
-| `dev/MinerU` | MinerU2.5-Pro-2605 service and local inference script |
-| `dev/PaddleOcr` | PaddleOCR-VL 1.6 service and local inference script |
+| `dev/DeepseekOcr` | DeepSeek-OCR 2 service and local inference script |
+| `dev/MinerU` | MinerU2.5-Pro service and local inference script |
+| `dev/PaddleOcr` | PaddleOCR-VL-1.6 service and local inference script |
 | `test_deepseekocr`, `test_mineru`, `test_paddleocr` | Batch OCR and benchmark clients |
 | `evaluation` | NED, exact match accuracy, benchmark consolidation, paired statistics, publication export, and figures |
 | `generation` | Standalone synthetic rendering and deterministic transformation replay |
 
 See [service instructions](dev/README.md) and [evaluation instructions](evaluation/README.md).
 Use separate Python environments for the three inference backends. GPU dependencies must be installed and validated on the target inference server.
+
+## Evaluated model versions
+
+The experiment author confirmed these versions and Hugging Face identifiers. [model_registry.json](model_registry.json) is the shared source for evaluation and figure labels; old family names remain accepted as input aliases. Immutable weight commit revisions were not recorded.
+
+| Code | Model version | Hugging Face identifier |
+| --- | --- | --- |
+| DS | DeepSeek-OCR 2 | `deepseek-ai/DeepSeek-OCR-2` |
+| MU | MinerU2.5-Pro | `opendatalab/MinerU2.5-Pro-2605-1.2B` |
+| PO | PaddleOCR-VL-1.6 | `PaddlePaddle/PaddleOCR-VL-1.6` |
 
 ## Client and evaluation setup
 

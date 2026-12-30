@@ -14,7 +14,7 @@ from ci_parser import CIParser
 # -----------------------------
 metrics = None
 
-app = FastAPI(title="MinerU2.5-Pro 2605 OCR API")
+app = FastAPI(title="MinerU2.5-Pro OCR API")
 
 llm = None
 client = None
@@ -42,7 +42,7 @@ async def startup_event():
     parser = CIParser()
     metrics.loaded()
 
-    print(f"MinerU: startup completed in {metrics.load_time:.3f} seconds (model and parser)", flush=True)
+    print(f"MinerU2.5-Pro: startup completed in {metrics.load_time:.3f} seconds (model and parser)", flush=True)
 
 # -----------------------------
 # Shutdown Event

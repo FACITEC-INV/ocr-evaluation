@@ -33,7 +33,7 @@ Without options, input and output use the sibling `../experimento` directory, ou
 | `sintetico` | Synthetic original |
 | `sintetico_aum` | Synthetic augmented |
 
-Each folder contains `gt.csv` and `resultado/{deepseek,paddleocr,mineru}/resultado_dep.csv`. Historical model labels are DeepSeek-OCR, PaddleOCR-VL, and MinerU2.5. Update paths and labels explicitly for a new checkpoint. Synthetic augmented data can include originals; only `source_type=synthetic_augmented` enters that subset.
+Each folder contains `gt.csv` and `resultado/{deepseek,paddleocr,mineru}/resultado_dep.csv`. The author-confirmed models are DeepSeek-OCR 2, MinerU2.5-Pro, and PaddleOCR-VL-1.6. Their Hugging Face identifiers and legacy input aliases are maintained in `model_registry.json`. Use a separate output directory and update that registry for a future checkpoint change. Synthetic augmented data can include originals; only `source_type=synthetic_augmented` enters that subset.
 
 Combined datasets concatenate original and augmented detail rows. Correct/evaluated counts are summed rather than averaging subset percentages. Duplicate combined image identifiers are rejected. The statistical protocol expects 50/350/400 real images and 100/700/800 synthetic images for original/augmented/combined sets.
 

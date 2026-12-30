@@ -787,9 +787,9 @@ L 502.582677 329.811024
   </g>
   <g id="legend_1">
    <g id="line2d_35">
-    <path d="M 123.254048 16.777559
-L 132.254048 16.777559
-L 141.254048 16.777559
+    <path d="M 105.006548 16.777559
+L 114.006548 16.777559
+L 123.006548 16.777559
 " style="fill: none; stroke: #0072b2; stroke-width: 1.2; stroke-linecap: square"/>
     <defs>
      <path id="m78b3c17ec4" d="M 0 2
@@ -805,16 +805,16 @@ z
 " style="stroke: #0072b2"/>
     </defs>
     <g>
-     <use xlink:href="#m78b3c17ec4" x="132.254048" y="16.777559" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m78b3c17ec4" x="114.006548" y="16.777559" style="fill: #0072b2; stroke: #0072b2"/>
     </g>
    </g>
    <g id="text_43">
-    <text style="font-size: 9px; font-family: 'Times New Roman'; text-anchor: start" x="148.454048" y="19.927559" transform="rotate(-0 148.454048 19.927559)">DeepSeek-OCR</text>
+    <text style="font-size: 9px; font-family: 'Times New Roman'; text-anchor: start" x="130.206548" y="19.927559" transform="rotate(-0 130.206548 19.927559)">DeepSeek-OCR 2</text>
    </g>
    <g id="line2d_36">
-    <path d="M 222.642173 16.777559
-L 231.642173 16.777559
-L 240.642173 16.777559
+    <path d="M 211.144673 16.777559
+L 220.144673 16.777559
+L 229.144673 16.777559
 " style="fill: none; stroke: #d55e00; stroke-width: 1.2; stroke-linecap: square"/>
     <defs>
      <path id="mc1c61f9341" d="M -2 2
@@ -825,16 +825,16 @@ z
 " style="stroke: #d55e00; stroke-linejoin: miter"/>
     </defs>
     <g>
-     <use xlink:href="#mc1c61f9341" x="231.642173" y="16.777559" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#mc1c61f9341" x="220.144673" y="16.777559" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="text_44">
-    <text style="font-size: 9px; font-family: 'Times New Roman'; text-anchor: start" x="247.842173" y="19.927559" transform="rotate(-0 247.842173 19.927559)">MinerU2.5</text>
+    <text style="font-size: 9px; font-family: 'Times New Roman'; text-anchor: start" x="236.344673" y="19.927559" transform="rotate(-0 236.344673 19.927559)">MinerU2.5-Pro</text>
    </g>
    <g id="line2d_37">
-    <path d="M 303.787016 16.777559
-L 312.787016 16.777559
-L 321.787016 16.777559
+    <path d="M 307.787798 16.777559
+L 316.787798 16.777559
+L 325.787798 16.777559
 " style="fill: none; stroke: #009e73; stroke-width: 1.2; stroke-linecap: square"/>
     <defs>
      <path id="m2ed78f905d" d="M 0 -2
@@ -844,11 +844,11 @@ z
 " style="stroke: #009e73; stroke-linejoin: miter"/>
     </defs>
     <g>
-     <use xlink:href="#m2ed78f905d" x="312.787016" y="16.777559" style="fill: #009e73; stroke: #009e73; stroke-linejoin: miter"/>
+     <use xlink:href="#m2ed78f905d" x="316.787798" y="16.777559" style="fill: #009e73; stroke: #009e73; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="text_45">
-    <text style="font-size: 9px; font-family: 'Times New Roman'; text-anchor: start" x="328.987016" y="19.927559" transform="rotate(-0 328.987016 19.927559)">PaddleOCR-VL</text>
+    <text style="font-size: 9px; font-family: 'Times New Roman'; text-anchor: start" x="332.987798" y="19.927559" transform="rotate(-0 332.987798 19.927559)">PaddleOCR-VL-1.6</text>
    </g>
   </g>
  </g>

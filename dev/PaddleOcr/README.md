@@ -1,6 +1,6 @@
-# PaddleOCR-VL 1.6
+# PaddleOCR-VL-1.6
 
-`api.py` and `app.py` select `PaddleOCRVL(pipeline_version="v1.6")`. Use a dedicated GPU environment with a PaddleOCR version supporting that pipeline, its compatible framework dependencies, FastAPI, Uvicorn, python-multipart, and fuzzywuzzy. Validate installation and model loading on the target server.
+`api.py` and `app.py` select `PaddleOCRVL(pipeline_version="v1.6")`. The experiment author confirmed the model identifier `PaddlePaddle/PaddleOCR-VL-1.6`, recorded in `model_registry.json`. Use a dedicated GPU environment with a PaddleOCR version supporting that pipeline, its compatible framework dependencies, FastAPI, Uvicorn, python-multipart, and fuzzywuzzy. Validate installation and model loading on the target server.
 
 ```sh
 uvicorn api:app --host 127.0.0.1 --port 8000

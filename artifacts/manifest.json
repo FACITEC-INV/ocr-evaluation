@@ -5,19 +5,26 @@
   "real_original_metric_images_per_model": 50,
   "real_augmented_metric_images_per_model": 350,
   "models": [
-    "DeepSeek-OCR",
-    "MinerU2.5",
-    "PaddleOCR-VL"
+    "DeepSeek-OCR 2",
+    "MinerU2.5-Pro",
+    "PaddleOCR-VL-1.6"
   ],
   "metric_rows": 3600,
   "benchmark_rows": 3600,
   "generation_seeds": "per_image_seeds_not_recovered",
-  "checkpoint_revisions": "not_recorded_in_historical_files",
+  "checkpoint_revisions": "weight_commit_revisions_not_recorded",
   "real_data_policy": "Numerical metrics and geometry only; no images, ground truth, OCR, source names, UUIDs, image hashes, paths, or error messages.",
   "statistical_tables": "Existing raw test statistics with primary Holm families refreshed; descriptive statistics and bootstrap intervals are not recalculated.",
   "confirmed_experiment_seeds": {
     "real_augmented": 42,
     "synthetic_original": 42,
     "synthetic_augmented": 42
+  },
+  "model_registry": "model_registry.json",
+  "model_version_source": "user_confirmation",
+  "hugging_face_ids": {
+    "DeepSeek-OCR 2": "deepseek-ai/DeepSeek-OCR-2",
+    "MinerU2.5-Pro": "opendatalab/MinerU2.5-Pro-2605-1.2B",
+    "PaddleOCR-VL-1.6": "PaddlePaddle/PaddleOCR-VL-1.6"
   }
 }

@@ -14,7 +14,7 @@ from ci_parser import CIParser
 
 metrics = None
 
-app = FastAPI(title="DeepSeek OCR 2 API")
+app = FastAPI(title="DeepSeek-OCR 2 API")
 
 llm = None
 parser = None

@@ -123,7 +123,7 @@ class StatisticalTests(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         f = pd.read_csv(root / "artifacts/statistics/friedman_results.csv", float_precision="round_trip").set_index(["subset", "metric", "category"])
         w = pd.read_csv(root / "artifacts/statistics/wilcoxon_holm_results.csv", float_precision="round_trip").set_index(["subset", "metric", "category", "model_a", "model_b"])
-        aliases = {"DS": "DeepSeek-OCR", "MU": "MinerU2.5", "PO": "PaddleOCR-VL"}
+        aliases = {entry["abbreviation"]: entry["display_name"] for entry in sa.REGISTRY["models"]}
         section, header, compared = None, None, 0
         for line in (root / "Supplementary_statistical_tables_complete.md").read_text(encoding="utf-8").splitlines():
             if line.startswith("## Table "):

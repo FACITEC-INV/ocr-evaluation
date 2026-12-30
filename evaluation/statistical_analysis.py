@@ -15,7 +15,7 @@ from legacy_schema import english_columns
 import statsmodels
 from statsmodels.stats.multitest import multipletests
 
-MODELS = {"deepseek": "DeepSeek-OCR", "mineru": "MinerU2.5", "paddleocr": "PaddleOCR-VL"}
+from model_registry import MODELS, MODEL_IDS, REGISTRY, canonical_model_columns
 BASE = {"original": ("Real original", 50, 50), "aumentada": ("Real augmented", 350, 50),
         "sintetico": ("Synthetic original", 100, 100), "sintetico_aum": ("Synthetic augmented", 700, 100)}
 CATEGORIES = ["Overall", "Text", "Dates", "ID"]
@@ -211,7 +211,7 @@ def adjust_test_tables(friedman, wilcoxon):
     Secondary Friedman tests remain unadjusted; secondary Wilcoxon correction
     stays within each three-pair subset/metric/category family.
     """
-    f, w = friedman.copy(), wilcoxon.copy()
+    f, w = canonical_model_columns(friedman), canonical_model_columns(wilcoxon)
     fkeys = ["subset", "metric", "category"]
     wkeys = fkeys + ["model_a", "model_b"]
     for name, table, keys in [("Friedman", f, fkeys), ("Wilcoxon", w, wkeys)]:
@@ -285,7 +285,7 @@ def adjust_existing_tables(source, output):
         table.to_csv(output/filename, index=False, encoding="utf-8", float_format="%.17g")
     assert before == {name: hashlib.sha256((source/name).read_bytes()).hexdigest() for name in before}
     primary_f, primary_w = [table.loc[table.category.eq("Overall")] for table in corrected]
-    manifest = {"method": "Holm", "alpha": ALPHA, "primary_friedman_family_size": 12,
+    manifest = {"model_version_source": REGISTRY["version_source"], "models": MODEL_IDS, "method": "Holm", "alpha": ALPHA, "primary_friedman_family_size": 12,
                 "primary_wilcoxon_family_size": 36, "primary_friedman_significant": int(primary_f.significant.sum()),
                 "primary_wilcoxon_significant": int(primary_w.significant.sum()),
                 "primary_friedman_complete": bool(primary_f.adjustment_status.eq("complete").all() and len(primary_f) == 12),
@@ -385,7 +385,7 @@ def run(root, output, run_id, confirmed=False, origin_map=None):
         for (sheet,table),filename in zip(tables.items(),files):
             table.to_csv(output/filename,index=False,encoding="utf-8-sig")
             table.to_excel(writer,sheet_name=sheet,index=False)
-    report = ["# Statistical analysis of OCR performance", f"Execution: {run_id}. Input provenance was confirmed by the operator; model checkpoint revisions are not inferred from directory labels.",
+    report = ["# Statistical analysis of OCR performance", f"Execution: {run_id}. Input provenance was confirmed by the operator; model release versions follow the author-confirmed registry; immutable weight revisions were not recorded.",
         "## Methods", "Previously computed per-image NED and EMA were read directly; neither metric was recalculated. Only identifiers and parent links were read from ground-truth metadata. Exact image sets and all metric values were validated across models; no silent complete-case selection was used.",
         "Each augmented image was linked to its parent. Explicit original_filename/parent_id metadata links original filenames to parent UUIDs when available; one-to-one correspondence and coverage are validated. For augmented and combined subsets, arithmetic means within each origin were the paired observations. Original images each formed one independent unit. Image-level descriptives summarize all images; origin-level descriptives summarize within-origin means. SD uses ddof=1; quartiles use linear interpolation.",
         "Mean confidence intervals are 95% percentile cluster bootstrap intervals (10,000 resamples, numpy default_rng seed 42, origins sampled with replacement). Entire clusters were retained. Image-level means weight sampled clusters by their image counts; origin-level means weight origins equally. The RNG is reset for each model/metric/category, using common resampling when origin order agrees.",

@@ -10,7 +10,7 @@ import os
 
 metrics = None
 
-app = FastAPI(title="PaddleOCR-VL 1.6 API")
+app = FastAPI(title="PaddleOCR-VL-1.6 API")
 
 pipeline = None
 parser = None
@@ -32,7 +32,7 @@ async def startup_event():
     parser = CIParser()
     metrics.loaded()
 
-    print(f"PaddleOCR-VL: startup completed in {metrics.load_time:.3f} seconds (model and parser)", flush=True)
+    print(f"PaddleOCR-VL-1.6: startup completed in {metrics.load_time:.3f} seconds (model and parser)", flush=True)
 
 # -----------------------------
 # Shutdown
