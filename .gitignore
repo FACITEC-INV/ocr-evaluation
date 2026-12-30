@@ -1,0 +1,30 @@
+# Deny files by default; keep private research data local.
+*
+!/.gitignore
+!/README.md
+!/requirements-evaluation.txt
+!/PUBLICATION_REVIEW.md
+!/dev/
+!/dev/README.md
+!/dev/DeepseekOcr/
+!/dev/DeepseekOcr/*.py
+!/dev/DeepseekOcr/README.md
+!/dev/MinerU/
+!/dev/MinerU/*.py
+!/dev/MinerU/README.md
+!/dev/PaddleOcr/
+!/dev/PaddleOcr/*.py
+!/dev/PaddleOcr/README.md
+!/mediciones/
+!/mediciones/*.py
+!/mediciones/README.md
+!/test_deepseekocr/
+!/test_deepseekocr/*.py
+!/test_mineru/
+!/test_mineru/*.py
+!/test_paddleocr/
+!/test_paddleocr/*.py
+# Never publish caches or generated data, including inside source folders.
+**/__pycache__/
+**/.env*
+**/*.pyc
