@@ -56,7 +56,7 @@ def clean_parameters(raw):
     return obj
 
 
-def export(root, output, image_archives=None, statistics=None):
+def export(root, output, image_archives=None, statistics=None, real_experiment_seed=None):
     root, output = Path(root).resolve(), Path(output).resolve()
     if root == output or root in output.parents:
         raise ValueError("Keep publication output outside private experiment storage")
@@ -100,6 +100,9 @@ def export(root, output, image_archives=None, statistics=None):
                       "severity": row.get("severity") or "none", "width": width, "height": height,
                       "seed": "", "seed_status": "not_recovered",
                       "transformation_parameters": json.dumps(clean_parameters(row.get("transformation_parameters", "{}")), sort_keys=True)}
+            if folder == "aumentada" and real_experiment_seed is not None:
+                public["experiment_seed"] = real_experiment_seed
+                public["experiment_seed_source"] = "user_provided_configuration"
             if synthetic:
                 public["filename"] = identity + ".png"
                 public["original_filename"] = origin + ".png"
@@ -111,6 +114,10 @@ def export(root, output, image_archives=None, statistics=None):
     meta = pd.DataFrame(metadata)
     for dataset, part in meta.groupby("dataset", sort=True):
         # Real metadata never includes source filenames, UUIDs, hashes, or text.
+        if dataset != "real_augmented":
+            part = part.drop(columns=["experiment_seed", "experiment_seed_source"], errors="ignore")
+        if "experiment_seed" in part:
+            part["experiment_seed"] = part.experiment_seed.astype("Int64")
         if dataset.startswith("real"):
             part = part.drop(columns=["filename", "original_filename", "sha256"], errors="ignore")
         write_csv(part, output / "datasets" / (dataset + "_metadata.csv"))
@@ -213,7 +220,8 @@ def export(root, output, image_archives=None, statistics=None):
     manifest = {"version": 1, "synthetic_original_images": len(frames["sintetico"]), "synthetic_augmented_images": len(frames["sintetico_aum"]),
                 "real_original_metric_images_per_model": len(frames["original"]), "real_augmented_metric_images_per_model": len(frames["aumentada"]),
                 "models": list(MODELS.values()), "metric_rows": len(details), "benchmark_rows": len(benchmarks),
-                "generation_seeds": "not_recovered_for_historical_experiment",
+                "generation_seeds": "per_image_seeds_not_recovered",
+                "confirmed_experiment_seeds": {"real_augmented": real_experiment_seed} if real_experiment_seed is not None else {},
                 "checkpoint_revisions": "not_recorded_in_historical_files",
                 "real_data_policy": "Numerical metrics and geometry only; no images, ground truth, OCR, source names, UUIDs, image hashes, paths, or error messages.",
                 "statistical_tables": "Existing historical tables; not recalculated by this exporter." if statistics else "not_exported"}
@@ -227,8 +235,11 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--image-archives", type=Path)
     parser.add_argument("--statistics", type=Path)
+    parser.add_argument("--real-experiment-seed", type=int, help="User-confirmed base seed; does not establish per-image seeds")
     args = parser.parse_args()
-    export(args.experiments, args.output, args.image_archives, args.statistics)
+    if args.real_experiment_seed is not None and not 0 <= args.real_experiment_seed < 2**32:
+        parser.error("Base seed must be an unsigned 32-bit integer")
+    export(args.experiments, args.output, args.image_archives, args.statistics, args.real_experiment_seed)
 
 
 if __name__ == "__main__":

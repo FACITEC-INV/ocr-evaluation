@@ -1,0 +1,14 @@
+{
+  "dataset": "real_augmented",
+  "experiment_seed": 42,
+  "source": "user_provided_configuration_screenshot",
+  "target_source": "real",
+  "output_format": "PNG",
+  "output_quality": 90,
+  "base_documents": 50,
+  "variants_per_base": 7,
+  "expected_output_images": 350,
+  "per_image_seeds": "not_recovered",
+  "source_processing_order": "not_verified",
+  "synthetic_experiment_seed": "not_confirmed_by_this_screenshot"
+}

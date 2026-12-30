@@ -26,14 +26,14 @@ Real data publication includes numerical evaluation results and geometry only. N
 
 ## Reproducibility and limitations
 
-Metadata includes actual image width/height, explicit origin links, transformation code/severity, and recovered effective parameters. Historical generation seeds are empty and marked `not_recovered`; no seeds are inferred or fabricated. The accessible generator database and ZIPs did not match the experiment's image identifiers. Exact checkpoint revisions were not recorded in the historical files, so the model-family labels do not certify the newly configured service versions.
+Metadata includes actual image width/height, explicit origin links, transformation code/severity, and recovered effective parameters. The user-provided configuration screenshot confirms base experiment seed **42** for the 50 real originals and their 350 variants, with PNG output and quality 90. See `datasets/real_experiment_configuration.json`. It does not confirm the synthetic experiment seed. Per-image generation seeds remain empty and marked `not_recovered`: deriving them also requires the original document/variant processing order, which was not verified. No per-image seed is inferred from the new public identifiers. The accessible generator database and ZIPs did not match the experiment's image identifiers. Exact checkpoint revisions were not recorded in the historical files, so the model-family labels do not certify the newly configured service versions.
 
 Existing statistical tables are copied with free-text notes omitted; they were not recalculated by the publication exporter. The historical analysis uses origin clusters for augmented/combined inference. Transformation summaries and figures are descriptive and do not add new significance claims. For recorded notes, methods, and limitations use the evaluation documentation and retain the private original reports.
 
 Rebuild the public tables from private experiment inputs:
 
 ```sh
-python evaluation/export_research_artifacts.py --experiments /private/experiments --output /public/artifacts --statistics /private/statistical_run --image-archives /public/release_files
+python evaluation/export_research_artifacts.py --experiments /private/experiments --output /public/artifacts --statistics /private/statistical_run --image-archives /public/release_files --real-experiment-seed 42
 ```
 
 Render figures:

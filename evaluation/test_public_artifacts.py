@@ -16,7 +16,7 @@ class PublicArtifactTests(unittest.TestCase):
         allowed = {"dataset", "image_id", "origin_id", "transformation", "severity", "width", "height", "seed", "seed_status", "transformation_parameters"}
         for dataset in ["real_original", "real_augmented"]:
             table = pd.read_csv(ARTIFACTS / "datasets" / (dataset+"_metadata.csv"))
-            self.assertEqual(set(table.columns), allowed)
+            self.assertEqual(set(table.columns), allowed | ({"experiment_seed", "experiment_seed_source"} if dataset == "real_augmented" else set()))
             self.assertTrue(table.image_id.str.fullmatch(r"R[0-9]{4}(?:_T0[1-68]_(?:mild|moderate|severe))?").all())
             self.assertFalse((ARTIFACTS / "datasets" / (dataset+"_ground_truth.csv")).exists())
 
@@ -50,7 +50,16 @@ class PublicArtifactTests(unittest.TestCase):
             frame = pd.read_csv(path)
             self.assertTrue(frame.seed.isna().all())
             self.assertTrue(frame.seed_status.eq("not_recovered").all())
-        self.assertEqual(json.loads((ARTIFACTS / "manifest.json").read_text())["generation_seeds"], "not_recovered_for_historical_experiment")
+        self.assertEqual(json.loads((ARTIFACTS / "manifest.json").read_text())["generation_seeds"], "per_image_seeds_not_recovered")
+
+    def test_confirmed_base_seed_is_scoped_to_real_experiment(self):
+        manifest = json.loads((ARTIFACTS / "manifest.json").read_text())
+        self.assertEqual(manifest["confirmed_experiment_seeds"], {"real_augmented": 42})
+        real = pd.read_csv(ARTIFACTS / "datasets/real_augmented_metadata.csv")
+        self.assertTrue(real.experiment_seed.eq(42).all())
+        self.assertTrue(real.seed.isna().all())
+        for dataset in ["synthetic_original", "synthetic_augmented"]:
+            self.assertNotIn("experiment_seed", pd.read_csv(ARTIFACTS / "datasets" / (dataset+"_metadata.csv")).columns)
 
 
 if __name__ == "__main__": unittest.main()
