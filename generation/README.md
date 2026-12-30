@@ -13,7 +13,7 @@ This creates **a new dataset**, with an original marked experimental layout and 
 
 ## Historical experiment
 
-The released historical originals use a different background/layout. Their full template, generation seeds, and exact environment were not recovered from the accessible generator database or exports. The local Docker data volume was unavailable during extraction. The new generation command does **not** claim to recreate those original images.
+The released historical originals use a different background/layout. The user confirmed historical base experiment seed 42. The full historical template, per-image seeds, and exact environment were not recovered from the accessible generator database or exports. The local Docker data volume was unavailable during extraction. The new generation command does **not** claim to recreate those original images.
 
 The historical augmented metadata contains the actual seven deterministic operations and their effective parameters. After extracting the original-image release archive:
 

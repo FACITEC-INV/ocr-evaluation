@@ -1,0 +1,14 @@
+{
+  "datasets": [
+    "synthetic_original",
+    "synthetic_augmented"
+  ],
+  "experiment_seed": 42,
+  "source": "user_confirmation",
+  "base_documents": 100,
+  "variants_per_base": 7,
+  "augmented_images": 700,
+  "per_image_seeds": "not_recovered",
+  "source_processing_order": "not_verified",
+  "exact_original_template": "not_recovered"
+}

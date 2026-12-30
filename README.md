@@ -40,7 +40,7 @@ Each client makes one request per image for both OCR and benchmark metrics. Supp
 
 [Published artifacts](artifacts/README.md) include synthetic ground truth, metadata, per-image NED/EMA, per-field results, computational measurements, transformation summaries, statistical tables, and descriptive figures. Real-document data is limited to pseudonymous numerical results and geometry. The 800 synthetic images are available in the [research data release](https://github.com/FACITEC-INV/ocr-evaluation/releases/tag/research-artifacts-v1).
 
-[Standalone generation and replay](generation/README.md) were extracted from OCR Dataset Laboratory. The real-image experiment base seed is confirmed as 42 from the user-provided configuration. Historical per-image seeds, the synthetic experiment base seed, and the exact original synthetic template remain unverified; these limits are documented explicitly.
+[Standalone generation and replay](generation/README.md) were extracted from OCR Dataset Laboratory. The base seed is confirmed as 42 for both the real-image and synthetic experiments from user-provided evidence and confirmation. Historical per-image seeds and the exact original synthetic template remain unverified; these limits are documented explicitly.
 
 ## Language and historical data
 

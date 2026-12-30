@@ -52,14 +52,17 @@ class PublicArtifactTests(unittest.TestCase):
             self.assertTrue(frame.seed_status.eq("not_recovered").all())
         self.assertEqual(json.loads((ARTIFACTS / "manifest.json").read_text())["generation_seeds"], "per_image_seeds_not_recovered")
 
-    def test_confirmed_base_seed_is_scoped_to_real_experiment(self):
+    def test_confirmed_experiment_seeds_preserve_unknown_per_image_seeds(self):
         manifest = json.loads((ARTIFACTS / "manifest.json").read_text())
-        self.assertEqual(manifest["confirmed_experiment_seeds"], {"real_augmented": 42})
+        self.assertEqual(manifest["confirmed_experiment_seeds"], {"real_augmented": 42, "synthetic_original": 42, "synthetic_augmented": 42})
         real = pd.read_csv(ARTIFACTS / "datasets/real_augmented_metadata.csv")
         self.assertTrue(real.experiment_seed.eq(42).all())
         self.assertTrue(real.seed.isna().all())
         for dataset in ["synthetic_original", "synthetic_augmented"]:
-            self.assertNotIn("experiment_seed", pd.read_csv(ARTIFACTS / "datasets" / (dataset+"_metadata.csv")).columns)
+            frame = pd.read_csv(ARTIFACTS / "datasets" / (dataset+"_metadata.csv"))
+            self.assertTrue(frame.experiment_seed.eq(42).all())
+            self.assertTrue(frame.experiment_seed_source.eq("user_confirmation").all())
+            self.assertTrue(frame.seed.isna().all())
 
 
 if __name__ == "__main__": unittest.main()

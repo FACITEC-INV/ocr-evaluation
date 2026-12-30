@@ -9,6 +9,5 @@
   "variants_per_base": 7,
   "expected_output_images": 350,
   "per_image_seeds": "not_recovered",
-  "source_processing_order": "not_verified",
-  "synthetic_experiment_seed": "not_confirmed_by_this_screenshot"
+  "source_processing_order": "not_verified"
 }
