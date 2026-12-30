@@ -1,0 +1,6 @@
+Pillow==11.2.1
+numpy==2.2.5
+opencv-python-headless==4.11.0.86
+albumentations==2.0.8
+Faker==37.1.0
+pydantic==2.11.4

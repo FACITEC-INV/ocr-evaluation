@@ -1,0 +1,9 @@
+{
+  "replayed_images": 700,
+  "pixel_identical": 700,
+  "lineage_and_truth_matches": 700,
+  "embedded_metadata_images": 0,
+  "historical_seeds_recovered": false,
+  "execution_seed": 0,
+  "reason": "All seven selected transformations have fixed recorded parameters. Execution seed zero is not a recovered historical seed."
+}

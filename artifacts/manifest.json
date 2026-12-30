@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "synthetic_original_images": 100,
+  "synthetic_augmented_images": 700,
+  "real_original_metric_images_per_model": 50,
+  "real_augmented_metric_images_per_model": 350,
+  "models": [
+    "DeepSeek-OCR",
+    "MinerU2.5",
+    "PaddleOCR-VL"
+  ],
+  "metric_rows": 3600,
+  "benchmark_rows": 3600,
+  "generation_seeds": "not_recovered_for_historical_experiment",
+  "checkpoint_revisions": "not_recorded_in_historical_files",
+  "real_data_policy": "Numerical metrics and geometry only; no images, ground truth, OCR, source names, UUIDs, image hashes, paths, or error messages.",
+  "statistical_tables": "Existing historical tables; not recalculated by this exporter."
+}

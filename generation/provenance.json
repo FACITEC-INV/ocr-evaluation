@@ -1,0 +1,16 @@
+{
+  "upstream": "OCR Dataset Laboratory",
+  "license": "MIT",
+  "adaptations": [
+    "Standalone package without database, web application, or private storage dependencies",
+    "English field schema",
+    "Bundled catalog and licensed fonts",
+    "Explicit document labels preserved in Spanish"
+  ],
+  "source_sha256": {
+    "schemas.py": "b784f09675c1c03e937501bd3c0c5c3c41ae1eafc1b4d31773761f3e1b51a3c9",
+    "research_schemas.py": "dca3559b21d68e494b4bdada6e195aa6a8bac46360958be4ee414b013a7db19d",
+    "services\\synthetic.py": "f125bc5790cdd324bf9824f4632d2ae6c6b39c374c422e1bca82895bc42ecfcb",
+    "services\\augmentation.py": "519c54bb1f6e8d86049b9b85df65503b19e85e4fbe69428d8da3490d271f039b"
+  }
+}

@@ -1,0 +1,13 @@
+dataset,model,expected_images,metric_images,valid_benchmark_images,checkpoint_revision
+real_original,DeepSeek-OCR,50,50,50,not_recorded
+real_original,MinerU2.5,50,50,50,not_recorded
+real_original,PaddleOCR-VL,50,50,50,not_recorded
+real_augmented,DeepSeek-OCR,350,350,350,not_recorded
+real_augmented,MinerU2.5,350,350,350,not_recorded
+real_augmented,PaddleOCR-VL,350,350,350,not_recorded
+synthetic_original,DeepSeek-OCR,100,100,100,not_recorded
+synthetic_original,MinerU2.5,100,100,100,not_recorded
+synthetic_original,PaddleOCR-VL,100,100,100,not_recorded
+synthetic_augmented,DeepSeek-OCR,700,700,700,not_recorded
+synthetic_augmented,MinerU2.5,700,700,700,not_recorded
+synthetic_augmented,PaddleOCR-VL,700,700,700,not_recorded

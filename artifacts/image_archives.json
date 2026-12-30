@@ -1,0 +1,16 @@
+[
+  {
+    "filename": "synthetic_original_images.zip",
+    "images": 100,
+    "bytes": 152520247,
+    "sha256": "de6fdfcf4403f0ea321d9d15ecd6e2e323e2473906cdcceebc23d6754de32ffe",
+    "url": "https://github.com/FACITEC-INV/ocr-evaluation/releases/download/research-artifacts-v1/synthetic_original_images.zip"
+  },
+  {
+    "filename": "synthetic_augmented_images.zip",
+    "images": 700,
+    "bytes": 913369006,
+    "sha256": "adade907050badd12a7c32bb085b50a36c7d6bb9431cc8a31b56b6d6b889cdba",
+    "url": "https://github.com/FACITEC-INV/ocr-evaluation/releases/download/research-artifacts-v1/synthetic_augmented_images.zip"
+  }
+]

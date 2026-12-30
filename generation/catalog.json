@@ -1,0 +1,5 @@
+{
+  "names": ["Juan", "Carlos", "José", "Luis", "María", "Fernanda", "Ana", "Lucía", "Miguel", "Ángel", "Laura", "Beatriz", "Alberto", "Ramón", "Carmen", "Noemí", "Óscar", "Sofía"],
+  "surnames": ["González", "Benítez", "Martínez", "López", "Giménez", "Duarte", "Fernández", "Ramírez", "Ayala", "Rojas", "Vera", "Cáceres", "Núñez", "Peña"],
+  "locations": ["Asunción", "Ciudad del Este", "Encarnación", "Saltos del Guairá", "Curuguaty", "Katueté", "Hernandarias", "Pedro Juan Caballero", "Coronel Oviedo", "Caaguazú", "Villarrica", "Concepción", "San Lorenzo", "Luque", "Capiatá", "Pilar", "Caacupé", "San Estanislao", "Yby Yaú", "Filadelfia", "Mariscal Estigarribia"]
+}

@@ -20,7 +20,8 @@ Run all commands below from `ocr-evaluation`. The experiment tools default to th
 | `dev/MinerU` | MinerU2.5-Pro-2605 service and local inference script |
 | `dev/PaddleOcr` | PaddleOCR-VL 1.6 service and local inference script |
 | `test_deepseekocr`, `test_mineru`, `test_paddleocr` | Batch OCR and benchmark clients |
-| `evaluation` | NED, exact match accuracy, benchmark consolidation, and paired statistics |
+| `evaluation` | NED, exact match accuracy, benchmark consolidation, paired statistics, publication export, and figures |
+| `generation` | Standalone synthetic rendering and deterministic transformation replay |
 
 See [service instructions](dev/README.md) and [evaluation instructions](evaluation/README.md).
 Use separate Python environments for the three inference backends. GPU dependencies must be installed and validated on the target inference server.
@@ -33,7 +34,13 @@ python -m unittest discover -s evaluation -p 'test_*.py' -v
 python test_deepseekocr/batch_ocr_to_csv.py --input /path/to/private/images --output /path/to/private/results --api-url http://127.0.0.1:8000/ocr/
 ```
 
-Each client makes one request per image for both OCR and benchmark metrics. Supply private input files locally; no dataset is distributed.
+Each client makes one request per image for both OCR and benchmark metrics. Supply private input files locally or use the synthetic image release.
+
+## Research data and generation
+
+[Published artifacts](artifacts/README.md) include synthetic ground truth, metadata, per-image NED/EMA, per-field results, computational measurements, transformation summaries, statistical tables, and descriptive figures. Real-document data is limited to pseudonymous numerical results and geometry. The 800 synthetic images are available in the [research data release](https://github.com/FACITEC-INV/ocr-evaluation/releases/tag/research-artifacts-v1).
+
+[Standalone generation and replay](generation/README.md) were extracted from OCR Dataset Laboratory. Historical seeds and the original template were not recovered; these limits are documented explicitly.
 
 ## Language and historical data
 
@@ -43,7 +50,7 @@ The English schema is `filename`, `surnames`, `given_names`, `date_of_birth`, `p
 
 ## Data privacy
 
-The repository lives in its own `ocr-evaluation` directory. Keep private images, ground truth, OCR responses, and experiment outputs outside that directory. The `.gitignore` excludes common local inputs, generated data, credentials, environments, logs, model weights, and Python caches.
+The repository lives in its own `ocr-evaluation` directory. Keep private images, ground truth, OCR responses, and experiment outputs outside that directory. The `.gitignore` excludes common local inputs, generated data, credentials, environments, logs, model weights, and Python caches. Reviewed numerical tables and figures under `artifacts/` are explicitly versioned; the global exclusions still protect other local outputs.
 
 Clients default to the loopback address; use `--api-url` to select your own server. OCR responses and generated reports can contain personal information. Keep outputs and terminal logs private. Restrict server access to trusted users; the example services do not implement authentication.
 
