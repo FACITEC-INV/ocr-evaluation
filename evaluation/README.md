@@ -69,7 +69,7 @@ Reads only existing per-image `metricas_ned_detalle.csv` in the twelve base dire
 
 Default output is `../experimento/statistical_analysis/{run-id}`; `--output` selects another directory. Outputs are descriptive statistics, bootstrap confidence intervals, Friedman results, Wilcoxon-Holm results, a four-sheet workbook, and `statistical_report.md`. Input data is unchanged.
 
-Percentile bootstrap uses 10,000 origin-level resamples with seed 42. Descriptive values cover images and origin means; inference uses origin means exclusively. Friedman, Kendall W, and two-sided Wilcoxon with Holm are applied separately per subset/metric/category. Overall is primary; categories are exploratory. Holm adjusts the three pairs within a significant analysis, with no additional adjustment across subsets, categories, or metrics. Wilcoxon uses normal approximation, drops zero differences, and averages tied ranks; differences are rounded to 12 decimals only for ranking.
+Percentile bootstrap uses 10,000 origin-level resamples with seed 42. Descriptive values cover images and origin means; inference uses origin means exclusively. Friedman, Kendall W, and two-sided Wilcoxon are calculated per subset/metric/category. Overall is primary: Holm adjusts all 12 omnibus tests together and all 36 planned pairwise comparisons together, matching supplementary Tables S4 and S5. A primary pairwise conclusion also requires its Holm-significant omnibus test. Categories are exploratory: Friedman p-values remain unadjusted, and Holm adjusts the three pairs within each significant subset/metric/category analysis. Incomplete primary families are flagged `insufficient_family` and receive no adjusted significance claim. Wilcoxon uses normal approximation, drops zero differences, and averages tied ranks; differences are rounded to 12 decimals only for ranking.
 
 All four `ned_*` and four `EMA_*` category columns and image identifiers are required. Invalid/missing values, duplicates, or unequal image sets are rejected without silent intersection. Augmented images require `parent_id`. Missing requirements are reported as `insufficient_data`.
 
@@ -80,6 +80,18 @@ python evaluation/statistical_analysis.py --run-id new_run --confirm-new-run --o
 ```
 
 Map columns are `subset,filename,origin_id` (legacy `archivo` is accepted on input). Subset names are English, such as `Real original`. Combined subsets require validated matching origin sets. Augmented data can be analyzed separately when its original-file link is unavailable.
+
+## Refresh multiple-testing correction only
+
+To update recorded raw test results without rerunning OCR, recognition metrics, tests, descriptive statistics, or bootstrap intervals:
+
+```sh
+python evaluation/statistical_analysis.py --adjust-existing artifacts/statistics --output artifacts/statistics
+```
+
+Only `friedman_results.csv`, `wilcoxon_holm_results.csv`, and `multiple_testing_manifest.json` are written. Raw p-values, test statistics, Kendall W, and rank-biserial effects are preserved. The manifest records correction families, input/output hashes, protected descriptive/CI hashes, and significance counts. Columns distinguish raw significance, correction scope and family size, family completeness, adjusted pairwise significance, and the omnibus gate.
+
+Current complete primary families yield 12/12 significant Friedman and 32/36 significant Wilcoxon comparisons. The existing descriptive/CI tables and recognition figures remain unchanged numerically.
 
 ## Validation
 

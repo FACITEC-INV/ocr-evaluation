@@ -14,7 +14,7 @@
   "generation_seeds": "per_image_seeds_not_recovered",
   "checkpoint_revisions": "not_recorded_in_historical_files",
   "real_data_policy": "Numerical metrics and geometry only; no images, ground truth, OCR, source names, UUIDs, image hashes, paths, or error messages.",
-  "statistical_tables": "Existing historical tables; not recalculated by this exporter.",
+  "statistical_tables": "Existing raw test statistics with primary Holm families refreshed; descriptive statistics and bootstrap intervals are not recalculated.",
   "confirmed_experiment_seeds": {
     "real_augmented": 42,
     "synthetic_original": 42,

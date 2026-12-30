@@ -42,6 +42,18 @@ Each client makes one request per image for both OCR and benchmark metrics. Supp
 
 [Standalone generation and replay](generation/README.md) were extracted from OCR Dataset Laboratory. The base seed is confirmed as 42 for both the real-image and synthetic experiments from user-provided evidence and confirmation. Historical per-image seeds and the exact original synthetic template remain unverified; these limits are documented explicitly.
 
+## Statistical supplement
+
+[Complete supplementary tables](Supplementary_statistical_tables_complete.md) report primary Holm correction across 12 Friedman tests and 36 Wilcoxon comparisons, plus separately identified exploratory analyses. The statistical script and published test tables reproduce those families: 12/12 and 32/36 significant primary results.
+
+## Publication figures
+
+[Publication figure generator](publication_figures/README.md) exports three separate four-panel recognition figures as 600 DPI PNG files with a white background and 180 x 130 mm dimensions, plus PDF/SVG versions, the four plotted-data CSVs, and a validation/provenance manifest. It reuses the existing origin-level confidence intervals and descriptive statistics.
+
+```sh
+python publication_figures/generate_figures.py --artifacts artifacts --output publication_figures
+```
+
 ## Language and historical data
 
 Source identifiers, comments, messages, documentation, and new structured OCR field names use English. Spanish document label strings remain in parsers because the source documents are in Spanish. `evaluation/legacy_schema.py` converts historical Spanish CSV headers to English at the input boundary and rejects ambiguous mixed headers.

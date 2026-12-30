@@ -1,0 +1,26 @@
+{
+  "method": "Holm",
+  "alpha": 0.05,
+  "primary_friedman_family_size": 12,
+  "primary_wilcoxon_family_size": 36,
+  "primary_friedman_significant": 12,
+  "primary_wilcoxon_significant": 32,
+  "primary_friedman_complete": true,
+  "primary_wilcoxon_complete": true,
+  "exploratory_friedman": "unadjusted",
+  "exploratory_wilcoxon": "Holm within three pairs per subset/metric/category",
+  "raw_test_statistics_changed": false,
+  "bootstrap_recalculated": false,
+  "input_sha256": {
+    "friedman_results.csv": "1fcc4e1c282de5b27af9d06077cc7b3154721e5394ef7c780378601a992d2e99",
+    "wilcoxon_holm_results.csv": "0578a36c4a35c0553d471c0bb1330d3b4281d8e8d4df72b3df696a713c538902"
+  },
+  "unchanged_descriptive_ci_sha256": {
+    "descriptive_statistics.csv": "18cb61d5fa1c2a1e44a2702612944fb402a14cb847119d4d2affe961b91b129b",
+    "bootstrap_confidence_intervals.csv": "423002c01e1f741fbd02b41d09cddcd6d6094299dac6873a2d9ee1d5aeda31b4"
+  },
+  "output_sha256": {
+    "friedman_results.csv": "95caec93cf5b9fa7c9bb25316fc082d58b0f61597ee5bc251c31894cc56fbf13",
+    "wilcoxon_holm_results.csv": "00faa3ec9daf721f0d2870ab3a5aba95c00f3400ffb801c409e01a7962b42462"
+  }
+}

@@ -214,6 +214,8 @@ def export(root, output, image_archives=None, statistics=None, real_experiment_s
                 if table[col].fillna("").astype(str).str.contains(r"[/\\]|@|[0-9a-f]{8}-[0-9a-f]{4}", regex=True).any():
                     raise ValueError("Review statistical text before publication")
             write_csv(table, output / "statistics" / name)
+        from statistical_analysis import adjust_existing_tables
+        adjust_existing_tables(output / "statistics", output / "statistics")
     if image_archives:
         archives = Path(image_archives); archives.mkdir(parents=True, exist_ok=True)
         for dataset in ["synthetic_original", "synthetic_augmented"]:
@@ -227,7 +229,7 @@ def export(root, output, image_archives=None, statistics=None, real_experiment_s
                 "confirmed_experiment_seeds": ({"real_augmented": real_experiment_seed} if real_experiment_seed is not None else {}) | ({"synthetic_original": synthetic_experiment_seed, "synthetic_augmented": synthetic_experiment_seed} if synthetic_experiment_seed is not None else {}),
                 "checkpoint_revisions": "not_recorded_in_historical_files",
                 "real_data_policy": "Numerical metrics and geometry only; no images, ground truth, OCR, source names, UUIDs, image hashes, paths, or error messages.",
-                "statistical_tables": "Existing historical tables; not recalculated by this exporter." if statistics else "not_exported"}
+                "statistical_tables": "Existing raw test statistics with primary Holm families refreshed; descriptive statistics and bootstrap intervals are not recalculated." if statistics else "not_exported"}
     (output / "manifest.json").write_text(json.dumps(manifest, indent=2)+"\n", encoding="utf-8")
     print(json.dumps({"metric_rows": len(details), "benchmark_rows": len(benchmarks), "metadata_rows": len(meta), "synthetic_ground_truth_rows": len(truths)}))
 

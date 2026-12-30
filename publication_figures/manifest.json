@@ -1,0 +1,275 @@
+{
+  "hash_convention": "SHA-256; UTF-8 text line endings normalized to LF; binary files hashed as-is",
+  "inputs": {
+    "metrics": {
+      "path": "artifacts/results/per_image_metrics.csv",
+      "sha256": "73728bf8b670ff068a2bcd57f4b0636274cdf3a60d92b754d5af9d0925eaa735"
+    },
+    "descriptions": {
+      "path": "artifacts/statistics/descriptive_statistics.csv",
+      "sha256": "14238e79ec7cc3becba89d88f47fa50f22cc41ebea21e57e3458fc8eeabcac45"
+    },
+    "intervals": {
+      "path": "artifacts/statistics/bootstrap_confidence_intervals.csv",
+      "sha256": "5303cdc6da6c108bc7f365e7cd240fe97a24fedfc09c60563eed4dda79ff3a7f"
+    },
+    "consolidated": {
+      "path": "artifacts/summaries/by_dataset.csv",
+      "sha256": "307bcd63c92dca50c063a3a679d3e02a5456ecec2230d53dcbab28987411f8f8"
+    }
+  },
+  "script": {
+    "path": "publication_figures/generate_figures.py",
+    "sha256": "a533a056009472852afe3cc0ee91f23ad66264f2d7b4729fe9bbdfc4b2e67797"
+  },
+  "versions": {
+    "python": "3.13.14",
+    "matplotlib": "3.11.2",
+    "numpy": "2.6.0",
+    "pandas": "3.0.2"
+  },
+  "font": {
+    "family": "Times New Roman",
+    "filename": "times.ttf"
+  },
+  "layout": {
+    "width_mm": 180,
+    "height_mm": 130,
+    "png_dpi": 600,
+    "background": "white",
+    "pdf_fonttype": 42,
+    "svg_text": "editable text"
+  },
+  "model_order": [
+    "DeepSeek-OCR",
+    "MinerU2.5",
+    "PaddleOCR-VL"
+  ],
+  "model_colors": {
+    "DeepSeek-OCR": "#0072B2",
+    "MinerU2.5": "#D55E00",
+    "PaddleOCR-VL": "#009E73"
+  },
+  "statistical_level": "origin",
+  "ci_source": "statistics/bootstrap_confidence_intervals.csv",
+  "boxplot_source": "statistics/descriptive_statistics.csv",
+  "whiskers": "minimum and maximum origin means",
+  "csv_precision": "17 significant digits, no presentation rounding",
+  "validation": {
+    "passed": true,
+    "numeric_comparisons": 1584,
+    "max_absolute_difference": 2.842170943040401e-14,
+    "absolute_tolerance": 1e-10,
+    "relative_tolerance": 1e-09,
+    "sample_counts": [
+      {
+        "subset": "Real original",
+        "model": "DeepSeek-OCR",
+        "n_images": 50,
+        "n_origins": 50,
+        "images_per_origin": 1
+      },
+      {
+        "subset": "Real original",
+        "model": "MinerU2.5",
+        "n_images": 50,
+        "n_origins": 50,
+        "images_per_origin": 1
+      },
+      {
+        "subset": "Real original",
+        "model": "PaddleOCR-VL",
+        "n_images": 50,
+        "n_origins": 50,
+        "images_per_origin": 1
+      },
+      {
+        "subset": "Real augmented",
+        "model": "DeepSeek-OCR",
+        "n_images": 350,
+        "n_origins": 50,
+        "images_per_origin": 7
+      },
+      {
+        "subset": "Real augmented",
+        "model": "MinerU2.5",
+        "n_images": 350,
+        "n_origins": 50,
+        "images_per_origin": 7
+      },
+      {
+        "subset": "Real augmented",
+        "model": "PaddleOCR-VL",
+        "n_images": 350,
+        "n_origins": 50,
+        "images_per_origin": 7
+      },
+      {
+        "subset": "Synthetic original",
+        "model": "DeepSeek-OCR",
+        "n_images": 100,
+        "n_origins": 100,
+        "images_per_origin": 1
+      },
+      {
+        "subset": "Synthetic original",
+        "model": "MinerU2.5",
+        "n_images": 100,
+        "n_origins": 100,
+        "images_per_origin": 1
+      },
+      {
+        "subset": "Synthetic original",
+        "model": "PaddleOCR-VL",
+        "n_images": 100,
+        "n_origins": 100,
+        "images_per_origin": 1
+      },
+      {
+        "subset": "Synthetic augmented",
+        "model": "DeepSeek-OCR",
+        "n_images": 700,
+        "n_origins": 100,
+        "images_per_origin": 7
+      },
+      {
+        "subset": "Synthetic augmented",
+        "model": "MinerU2.5",
+        "n_images": 700,
+        "n_origins": 100,
+        "images_per_origin": 7
+      },
+      {
+        "subset": "Synthetic augmented",
+        "model": "PaddleOCR-VL",
+        "n_images": 700,
+        "n_origins": 100,
+        "images_per_origin": 7
+      },
+      {
+        "subset": "Real combined",
+        "model": "DeepSeek-OCR",
+        "n_images": 400,
+        "n_origins": 50,
+        "images_per_origin": 8
+      },
+      {
+        "subset": "Real combined",
+        "model": "MinerU2.5",
+        "n_images": 400,
+        "n_origins": 50,
+        "images_per_origin": 8
+      },
+      {
+        "subset": "Real combined",
+        "model": "PaddleOCR-VL",
+        "n_images": 400,
+        "n_origins": 50,
+        "images_per_origin": 8
+      },
+      {
+        "subset": "Synthetic combined",
+        "model": "DeepSeek-OCR",
+        "n_images": 800,
+        "n_origins": 100,
+        "images_per_origin": 8
+      },
+      {
+        "subset": "Synthetic combined",
+        "model": "MinerU2.5",
+        "n_images": 800,
+        "n_origins": 100,
+        "images_per_origin": 8
+      },
+      {
+        "subset": "Synthetic combined",
+        "model": "PaddleOCR-VL",
+        "n_images": 800,
+        "n_origins": 100,
+        "images_per_origin": 8
+      }
+    ],
+    "bootstrap_recalculated": false,
+    "recognition_metrics_recalculated": false
+  },
+  "outputs": [
+    {
+      "path": "figures/figure_03_overall_recognition.pdf",
+      "sha256": "328af55c61dcbacad837664d45d3354010dcf8aafa0dd6efdb8591fa053d7e83",
+      "bytes": 42917
+    },
+    {
+      "path": "figures/figure_03_overall_recognition.png",
+      "sha256": "52b5aa1b6ce053db37553ac0747fcbcf9b7cacdf2194f6b6fd4ef9da5cd1dd8c",
+      "bytes": 357119,
+      "width_px": 4251,
+      "height_px": 3070,
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "path": "figures/figure_03_overall_recognition.svg",
+      "sha256": "695a85c643627e8f7b945b98d27a18c82e54e57ee15fd5c5d118de738296e2c9",
+      "bytes": 43448
+    },
+    {
+      "path": "figures/figure_04_source_level_distributions.pdf",
+      "sha256": "b1718b61a5f3b9cef0343960f0403cc98669c93af99d1844a6ec1f225bc9245d",
+      "bytes": 38191
+    },
+    {
+      "path": "figures/figure_04_source_level_distributions.png",
+      "sha256": "460d57e4ac42243156f16ca7ea4f8b1343e249180e553b0a8ffc300afd14ae33",
+      "bytes": 399780,
+      "width_px": 4251,
+      "height_px": 3070,
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "path": "figures/figure_04_source_level_distributions.svg",
+      "sha256": "e2b2a727f6e23702c9e71e3bdc68c57cb214fc21bf115068e20d6284adc3d4ef",
+      "bytes": 38314
+    },
+    {
+      "path": "figures/figure_s01_category_recognition.pdf",
+      "sha256": "3c2d15bd65c1c734daeb2c3f8a75cae70239e828fcf230fa72a6b36430d451a1",
+      "bytes": 39369
+    },
+    {
+      "path": "figures/figure_s01_category_recognition.png",
+      "sha256": "eadb20dc2ba7d40c449bbae3680cbd18440f32c452c88b39bcd62bf596bc9cce",
+      "bytes": 297236,
+      "width_px": 4251,
+      "height_px": 3070,
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "background": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "path": "figures/figure_s01_category_recognition.svg",
+      "sha256": "6ebd08a7466df7eb2337a02f036cd04be33dcfc4055d90542a993b524dc068d8",
+      "bytes": 32173
+    }
+  ]
+}

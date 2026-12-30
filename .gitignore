@@ -31,3 +31,6 @@ experimento/
 *.pt
 *.pth
 *.safetensors
+
+# Local generated code index
+graphify-out/

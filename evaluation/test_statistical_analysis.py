@@ -73,4 +73,140 @@ class StatisticalTests(unittest.TestCase):
         with self.assertRaises(ValueError):sa.run(".","unused","test")
 
 
+    def test_primary_holm_families_match_supplement(self):
+        folder = Path(__file__).resolve().parents[1] / "artifacts/statistics"
+        original_f = pd.read_csv(folder / "friedman_results.csv", float_precision="round_trip")
+        original_w = pd.read_csv(folder / "wilcoxon_holm_results.csv", float_precision="round_trip")
+        f, w = sa.adjust_test_tables(original_f, original_w)
+        fp, wp = f.category.eq("Overall"), w.category.eq("Overall")
+        self.assertEqual(int(f.loc[fp, "significant"].sum()), 12)
+        self.assertEqual(int(w.loc[wp, "significant"].sum()), 32)
+        np.testing.assert_allclose(f.loc[fp, "p_holm"], multipletests(f.loc[fp, "p_value"], method="holm")[1])
+        np.testing.assert_allclose(w.loc[wp, "p_holm"], multipletests(w.loc[wp, "p_value"], method="holm")[1])
+        self.assertTrue(f.loc[fp, "family_size"].eq(12).all())
+        self.assertTrue(w.loc[wp, "family_size"].eq(36).all())
+        for old, new in [(original_f, f), (original_w, w)]:
+            for field in ["p_value", "statistic"]:
+                np.testing.assert_array_equal(old[field], new[field])
+        for _, group in w.loc[~wp].groupby(["subset", "metric", "category"]):
+            np.testing.assert_allclose(group.p_holm, multipletests(group.p_value, method="holm")[1])
+        self.assertTrue(f.loc[~fp, "p_holm"].isna().all())
+        self.assertTrue(f.loc[~fp, "correction_scope"].eq("unadjusted_exploratory").all())
+
+    def test_incomplete_primary_family_is_not_silently_reduced(self):
+        folder = Path(__file__).resolve().parents[1] / "artifacts/statistics"
+        f = pd.read_csv(folder / "friedman_results.csv")
+        w = pd.read_csv(folder / "wilcoxon_holm_results.csv")
+        f = f.drop(f.index[f.category.eq("Overall")][0])
+        w = w.drop(w.index[w.category.eq("Overall")][0])
+        corrected_f, corrected_w = sa.adjust_test_tables(f, w)
+        for table in [corrected_f, corrected_w]:
+            primary = table.loc[table.category.eq("Overall")]
+            self.assertTrue(primary.p_holm.isna().all())
+            self.assertTrue(primary.adjustment_status.eq("insufficient_family").all())
+            self.assertFalse(primary.significant.any())
+
+    def test_primary_pair_interpretation_requires_corrected_omnibus(self):
+        folder = Path(__file__).resolve().parents[1] / "artifacts/statistics"
+        f = pd.read_csv(folder / "friedman_results.csv")
+        w = pd.read_csv(folder / "wilcoxon_holm_results.csv")
+        f.loc[f.category.eq("Overall"), "p_value"] = .04
+        corrected_f, corrected_w = sa.adjust_test_tables(f, w)
+        self.assertFalse(corrected_f.loc[corrected_f.category.eq("Overall"), "significant"].any())
+        primary = corrected_w.loc[corrected_w.category.eq("Overall")]
+        self.assertEqual(int(primary.significant_holm.sum()), 32)
+        self.assertFalse(primary.omnibus_significant.any())
+        self.assertFalse(primary.significant.any())
+
+    def test_primary_supplement_values_match_published_adjustments(self):
+        from decimal import Decimal
+        root = Path(__file__).resolve().parents[1]
+        f = pd.read_csv(root / "artifacts/statistics/friedman_results.csv", float_precision="round_trip").set_index(["subset", "metric", "category"])
+        w = pd.read_csv(root / "artifacts/statistics/wilcoxon_holm_results.csv", float_precision="round_trip").set_index(["subset", "metric", "category", "model_a", "model_b"])
+        aliases = {"DS": "DeepSeek-OCR", "MU": "MinerU2.5", "PO": "PaddleOCR-VL"}
+        section, header, compared = None, None, 0
+        for line in (root / "Supplementary_statistical_tables_complete.md").read_text(encoding="utf-8").splitlines():
+            if line.startswith("## Table "):
+                section = line.split()[2].rstrip("."); header = None
+            if section not in ["S4", "S5"] or not line.startswith("|"): continue
+            cells = [v.strip().replace(chr(92), "") for v in line.strip().strip("|").split("|")]
+            if all(not v.strip(":- ") for v in cells): continue
+            if header is None: header = cells; continue
+            row = dict(zip(header, cells))
+            if section == "S4":
+                ref = f.loc[(row["Subset"], row["Metric"], "Overall")]
+                fields = {"Chi-square": "statistic", "Raw p": "p_value", "Holm p": "p_holm", "Kendall W": "kendalls_w"}
+            else:
+                first, second = row["Pair A\u2013B"].split("\u2013")
+                ref = w.loc[(row["Subset"], row["Metric"], "Overall", aliases[first], aliases[second])]
+                fields = {"W": "statistic", "Raw p": "p_value", "Holm p": "p_holm", "r": "rank_biserial"}
+                self.assertEqual(row["Significant"] == "Yes", bool(ref.significant))
+            for label, field in fields.items():
+                value = row[label]
+                tolerance = float(Decimal(".5") * Decimal(10)**Decimal(value).as_tuple().exponent)
+                tolerance += abs(float(ref[field])) * np.finfo(float).eps * 16
+                self.assertLessEqual(abs(float(value)-float(ref[field])), tolerance, (section, row, field))
+                compared += 1
+        self.assertEqual(compared, 192)
+
+    def test_full_pipeline_applies_primary_families_to_public_image_metrics(self):
+        root = Path(__file__).resolve().parents[1]
+        metrics = pd.read_csv(root/"artifacts/results/per_image_metrics.csv", float_precision="round_trip")
+        dataset_names = {"original": "real_original", "aumentada": "real_augmented", "sintetico": "synthetic_original", "sintetico_aum": "synthetic_augmented"}
+        columns = [col for group in sa.METRIC_COLUMNS.values() for col in group.values()]
+        with tempfile.TemporaryDirectory() as temporary:
+            experiments = Path(temporary)/"experiments"
+            for folder, dataset in dataset_names.items():
+                frame = metrics.loc[metrics.dataset.eq(dataset)]
+                population = frame.loc[frame.model.eq(next(iter(sa.MODELS.values())))].copy()
+                path = experiments/folder; path.mkdir(parents=True)
+                gt = pd.DataFrame({"filename": population.image_id, "image_id": population.image_id})
+                if dataset.endswith("augmented"):
+                    gt["parent_id"] = population.origin_id
+                    gt["original_filename"] = population.origin_id
+                    gt["source_type"] = "synthetic_augmented" if dataset.startswith("synthetic") else "augmented"
+                gt.to_csv(path/"gt.csv", index=False)
+                for key, model in sa.MODELS.items():
+                    location = path/"resultado"/key; location.mkdir(parents=True)
+                    detail = frame.loc[frame.model.eq(model), ["image_id", *columns]].rename(columns={"image_id": "filename"})
+                    detail.to_csv(location/"metricas_ned_detalle.csv", index=False, float_format="%.17g")
+            # Reuse a fixed test interval to exercise the full reporting pipeline
+            # without resampling historical confidence intervals.
+            with patch.object(sa, "bootstrap_means", return_value=(np.array([0.,1.]), np.array([0.,1.]))):
+                tables = sa.run(experiments, Path(temporary)/"output", "public-pipeline-check", confirmed=True)
+            f, w = tables["Friedman Test"], tables["Wilcoxon-Holm Test"]
+            self.assertEqual(int(f.loc[f.category.eq("Overall"), "significant"].sum()), 12)
+            self.assertEqual(int(w.loc[w.category.eq("Overall"), "significant"].sum()), 32)
+            self.assertTrue(w.loc[w.category.eq("Overall"), "adjustment_status"].eq("complete").all())
+            report = (Path(temporary)/"output/statistical_report.md").read_text(encoding="utf-8")
+            self.assertIn("complete family of 12 omnibus tests", report)
+            self.assertIn("36 planned primary pairwise tests", report)
+
+    def test_adjustment_only_preserves_bootstrap_and_descriptive_files(self):
+        import hashlib
+        folder = Path(__file__).resolve().parents[1] / "artifacts/statistics"
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            for filename in ["friedman_results.csv", "wilcoxon_holm_results.csv", "bootstrap_confidence_intervals.csv", "descriptive_statistics.csv"]:
+                (root/filename).write_bytes((folder/filename).read_bytes())
+            protected = {name: hashlib.sha256((root/name).read_bytes()).hexdigest() for name in ["bootstrap_confidence_intervals.csv", "descriptive_statistics.csv"]}
+            sa.adjust_existing_tables(root, root)
+            self.assertEqual(protected, {name: hashlib.sha256((root/name).read_bytes()).hexdigest() for name in protected})
+            self.assertTrue((root/"multiple_testing_manifest.json").is_file())
+
+
+class MissingInputTests(unittest.TestCase):
+    def test_unavailable_inputs_produce_no_primary_significance_claim(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            tables = sa.run(root / "missing", root / "report", "missing-input-check", confirmed=True)
+            f = tables["Friedman Test"]
+            primary = f.loc[f.category.eq("Overall")]
+            self.assertEqual(len(primary), 12)
+            self.assertTrue(primary.p_holm.isna().all())
+            self.assertTrue(primary.adjustment_status.eq("insufficient_family").all())
+            self.assertFalse(primary.significant.any())
+            self.assertTrue(tables["Wilcoxon-Holm Test"].empty)
+
+
 if __name__=="__main__":unittest.main()
